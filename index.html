@@ -26,6 +26,7 @@
       color: #222;
       line-height: 1.6;
       background: #fff;
+      overflow-wrap: break-word;
     }
     a { color: #1a0dab; text-decoration: none; }
     a:hover { text-decoration: underline; }
@@ -220,9 +221,15 @@
     }
 
     @media (max-width: 640px) {
-      .topbar .wrap { flex-wrap: wrap; }
-      .topbar nav { margin-left: 0; width: 100%; gap: 10px; }
-      .about-grid { grid-template-columns: 1fr; }
+      .wrap { padding: 0 16px; }
+      .topbar { position: static; padding: 7px 0; }
+      .topbar .wrap { flex-wrap: wrap; gap: 9px 16px; font-size: 12.5px; }
+      .about-grid { grid-template-columns: 1fr; gap: 14px; }
+      .news-list { max-height: 200px; }
+      .pub-list li { gap: 12px; }
+      .pub-thumb { width: 76px; }
+      .entry-head { flex-direction: column; gap: 0; align-items: flex-start; }
+      .entry-date { white-space: normal; }
     }
   </style>
 </head>
