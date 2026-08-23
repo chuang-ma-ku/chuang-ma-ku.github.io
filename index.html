@@ -125,6 +125,20 @@
     }
     .pub-text { min-width: 0; }
     .pub-title { font-weight: 600; }
+    .pub-venue {
+      display: inline-block;
+      margin-right: 7px;
+      padding: 0 6px;
+      border-radius: 3px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 17px;
+      vertical-align: 1px;
+      white-space: nowrap;
+    }
+    .pub-venue-top { background: #1a0dab; color: #fff; }
+    .pub-venue-alt { background: #f2f2f2; color: #666; border: 1px solid #e2e2e2; }
     .pub-meta { font-size: 12.5px; color: #555; }
     .pub-meta em { font-style: italic; }
     .pub-meta sup { line-height: 0; }
@@ -174,7 +188,7 @@
 
     /* ── News ── */
     .news-list {
-      max-height: 120px;
+      max-height: 240px;
       overflow-y: auto;
       font-size: 12.5px;
       border: 1px solid #e0e0e0;
@@ -227,7 +241,7 @@
       .topbar { position: static; padding: 7px 0; }
       .topbar .wrap { flex-wrap: wrap; gap: 9px 16px; font-size: 12.5px; }
       .about-grid { grid-template-columns: 1fr; gap: 14px; }
-      .news-list { max-height: 200px; }
+      .news-list { max-height: 260px; }
       .pub-list li { gap: 12px; }
       .pub-thumb { width: 76px; }
       .entry-head { flex-direction: column; gap: 0; align-items: flex-start; }
@@ -288,12 +302,12 @@
   <section id="news">
     <h2>News</h2>
     <div class="news-list">
-      <div class="news-item"><span class="news-date">2026/08/22</span><span>First-author paper on mechanistic diagnostics of spatial lexical bias in multimodal large language models accepted to the <a href="https://2026.emnlp.org/" target="_blank">EMNLP 2026</a> Main Conference, to be held in Budapest in October. <a href="https://arxiv.org/abs/2606.01914" target="_blank">[link]</a></span></div>
+      <div class="news-item"><span class="news-date">2026/08/22</span><span>First-author paper on mechanistic diagnostics of spatial lexical bias in multimodal large language models accepted to the <a href="https://2026.emnlp.org/" target="_blank"><strong>EMNLP 2026</strong></a> Main Conference, to be held in Budapest in October. <a href="https://arxiv.org/abs/2606.01914" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/08/04</span><span>Submitted a second-author paper to the <a href="https://aclrollingreview.org/" target="_blank">ACL Rolling Review</a> August 2026 cycle.</span></div>
       <div class="news-item"><span class="news-date">2026/08/03</span><span>Committed a first-author paper to <a href="https://2026.emnlp.org/" target="_blank">EMNLP 2026</a>.</span></div>
       <div class="news-item"><span class="news-date">2026/08/01</span><span>Completed a review for <a href="https://cis.ieee.org/publications/t-neural-networks-and-learning-systems" target="_blank"><em>IEEE Transactions on Neural Networks and Learning Systems</em> (TNNLS)</a>.</span></div>
       <div class="news-item"><span class="news-date">2026/07/15</span><span>Completed a review for <a href="https://cis.ieee.org/publications/t-neural-networks-and-learning-systems" target="_blank"><em>IEEE Transactions on Neural Networks and Learning Systems</em> (TNNLS)</a>.</span></div>
-      <div class="news-item"><span class="news-date">2026/07/08</span><span>Co-authored paper on separating reasoning modes in hybrid-thinking LLMs (Path-Lock Expert) accepted at <a href="https://colmweb.org/" target="_blank">COLM 2026</a>, to be held in San Francisco in October. <a href="https://openreview.net/forum?id=vifGxn9AUq" target="_blank">[link]</a></span></div>
+      <div class="news-item"><span class="news-date">2026/07/08</span><span>Co-authored paper on separating reasoning modes in hybrid-thinking LLMs (Path-Lock Expert) accepted at <a href="https://colmweb.org/" target="_blank"><strong>COLM 2026</strong></a>, to be held in San Francisco in October. <a href="https://openreview.net/forum?id=vifGxn9AUq" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/07/06</span><span>Attended <a href="https://icml.cc/Conferences/2026" target="_blank">ICML 2026</a> in Seoul, South Korea.</span></div>
       <div class="news-item"><span class="news-date">2026/07/02</span><span>Completed reviewing for the <a href="https://aclrollingreview.org/" target="_blank">ACL Rolling Review</a> May 2026 cycle (EMNLP 2026 / AACL-IJCNLP 2026).</span></div>
       <div class="news-item"><span class="news-date">2026/07</span><span>Completed reviewing for <a href="https://neurips.cc/Conferences/2026" target="_blank">NeurIPS 2026</a>.</span></div>
@@ -307,7 +321,7 @@
       <div class="news-item"><span class="news-date">2025/12/12</span><span>Invited talk on neural collapse at Prof. Yoshino's group, Graduate School of Science, Osaka University.</span></div>
       <div class="news-item"><span class="news-date">2025/12/05</span><span>First-author poster at NeurIPS 2025, San Diego, USA, on neural collapse in ordinal regression. <a href="https://arxiv.org/abs/2506.05801" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2025/11/13</span><span>Presentation at <a href="https://ibisml.org/ibis2025/" target="_blank">IBIS 2025</a>, Okinawa, Japan.</span></div>
-      <div class="news-item"><span class="news-date">2025/09/18</span><span>First-author paper on neural collapse in ordinal regression accepted as poster at NeurIPS 2025 (initial scores: 5/4/4/4 out of 6, final: 5/4/4/4). <a href="https://arxiv.org/abs/2506.05801" target="_blank">[link]</a></span></div>
+      <div class="news-item"><span class="news-date">2025/09/18</span><span>First-author paper on neural collapse in ordinal regression accepted as poster at <strong>NeurIPS 2025</strong> (initial scores: 5/4/4/4 out of 6, final: 5/4/4/4). <a href="https://arxiv.org/abs/2506.05801" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2025/09/17</span><span>Co-authored paper "JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems" accepted at <a href="https://sites.google.com/view/mathnlp2025" target="_blank">MathNLP 2025</a> (EMNLP workshop).</span></div>
       <div class="news-item"><span class="news-date">2025/09/15</span><span>Oral presentation on neural collapse at the <a href="https://www.jps.or.jp/english/meetings-and-awards/annual/annual-index.html" target="_blank">80th Annual Meeting of the Physical Society of Japan</a>, Hiroshima.</span></div>
       <div class="news-item"><span class="news-date">2025/07/02</span><span>Completed reviewing for <a href="https://neurips.cc/Conferences/2025" target="_blank">NeurIPS 2025</a>.</span></div>
@@ -332,7 +346,7 @@
           <img src="papers/neurips2025-thumb.png" alt="NeurIPS 2025">
         </div>
         <div class="pub-text">
-          <span class="pub-title">Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model</span><br>
+          <span class="pub-venue pub-venue-top">NeurIPS 2025</span><span class="pub-title">Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model</span><br>
           <span class="pub-meta"><strong>Chuang Ma</strong>, Tomoyuki Obuchi, and Toshiyuki Tanaka. <strong><em>Advances in Neural Information Processing Systems (NeurIPS)</em>, 2025, Poster.</strong></span><br>
           <span class="pub-links"><a href="https://arxiv.org/pdf/2506.05801" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2506.05801" target="_blank">[arXiv]</a> <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/93da65de953f738e7160ef1125e288d1-Abstract-Conference.html" target="_blank">[Proceedings]</a> <a href="https://openreview.net/forum?id=pjTbFuv9ET" target="_blank">[OpenReview]</a> <a href="https://neurips.cc/virtual/2025/loc/san-diego/poster/115928" target="_blank">[Video]</a> <a href="https://neurips.cc/media/neurips-2025/Slides/115928.pdf" target="_blank">[Slides]</a> <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202025/115928.png" target="_blank">[Poster]</a></span>
         </div>
@@ -342,7 +356,7 @@
           <img src="papers/mechanistic2026-thumb.png" alt="Mechanistic Diagnostics of Spatial Lexical Bias">
         </div>
         <div class="pub-text">
-          <span class="pub-title">Mechanistic Diagnostics of Spatial Lexical Bias in Multimodal Large Language Model Spatial Reasoning</span><br>
+          <span class="pub-venue pub-venue-top">EMNLP 2026</span><span class="pub-title">Mechanistic Diagnostics of Spatial Lexical Bias in Multimodal Large Language Model Spatial Reasoning</span><br>
           <span class="pub-meta"><strong>Chuang Ma</strong>, Qianying Liu, Tomoyuki Obuchi, Fei Cheng, Wang Yang, Sudong Cai, Shuyuan Zheng, Akiko Aizawa, and Sadao Kurohashi. <strong><em>Conference on Empirical Methods in Natural Language Processing (EMNLP)</em>, 2026, Main Conference.</strong></span><br>
           <span class="pub-links"><a href="https://arxiv.org/pdf/2606.01914" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2606.01914" target="_blank">[arXiv]</a></span>
         </div>
@@ -352,7 +366,7 @@
           <img src="papers/pathlock2026-thumb.png" alt="Path-Lock Expert">
         </div>
         <div class="pub-text">
-          <span class="pub-title">Path-Lock Expert: Separating Reasoning Mode in Hybrid Thinking via Architecture-Level Separation</span><br>
+          <span class="pub-venue pub-venue-top">COLM 2026</span><span class="pub-title">Path-Lock Expert: Separating Reasoning Mode in Hybrid Thinking via Architecture-Level Separation</span><br>
           <span class="pub-meta">Shouren Wang<sup>*</sup>, Wang Yang<sup>*</sup>, <strong>Chuang Ma</strong>, Debargha Ganguly, Vikash Singh, Chaoda Song, Xinpeng Li, Xianxuan Long, Vipin Chaudhary, and Xiaotian Han. <strong><em>Conference on Language Modeling (COLM)</em>, 2026, Poster.</strong></span><br>
           <span class="pub-links"><a href="https://arxiv.org/pdf/2604.27201" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2604.27201" target="_blank">[arXiv]</a> <a href="https://openreview.net/forum?id=vifGxn9AUq" target="_blank">[OpenReview]</a> <a href="https://github.com/SR-A-W/path-lock-expert" target="_blank">[Code]</a></span>
         </div>
@@ -366,7 +380,7 @@
           <img src="papers/jmo2026-thumb.png" alt="JMO benchmark">
         </div>
         <div class="pub-text">
-          <span class="pub-title">JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</span><br>
+          <span class="pub-venue pub-venue-alt">Under review</span><span class="pub-title">JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</span><br>
           <span class="pub-meta">Qianying Liu, <strong>Chuang Ma</strong>, Chaoran Liu, Fei Cheng, and Sadao Kurohashi.</span>
         </div>
       </li>
@@ -375,7 +389,7 @@
           <img src="papers/agentskills2026-thumb.png" alt="A Survey on Agent Skills for LLMs">
         </div>
         <div class="pub-text">
-          <span class="pub-title">A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems</span><br>
+          <span class="pub-venue pub-venue-alt">SSRN</span><span class="pub-title">A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems</span><br>
           <span class="pub-meta">Wang Yang, Chaoda Song, Xinpeng Li, Shouren Wang, Nengbo Wang, Yanyan Zhang, <strong>Chuang Ma</strong>, Debargha Ganguly, Vikash Singh, Shuai Xu, Jing Ma, Yu Yin, Vipin Chaudhary, and Xiaotian Han. <em>SSRN preprint</em>, 2026.</span><br>
           <span class="pub-links"><a href="papers/ssrn-6746498.pdf" target="_blank">[PDF]</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6746498" target="_blank">[SSRN]</a></span>
         </div>
@@ -389,7 +403,7 @@
           <img src="papers/agentce2026-thumb.png" alt="AgentCE-Bench">
         </div>
         <div class="pub-text">
-          <span class="pub-title">AgentCE-Bench: Agent Configurable Evaluation with Scalable Horizons and Controllable Difficulty under Lightweight Environments</span><br>
+          <span class="pub-venue pub-venue-alt">arXiv</span><span class="pub-title">AgentCE-Bench: Agent Configurable Evaluation with Scalable Horizons and Controllable Difficulty under Lightweight Environments</span><br>
           <span class="pub-meta">Wang Yang, Chaoda Song, Xinpeng Li, Debargha Ganguly, <strong>Chuang Ma</strong>, Shouren Wang, Zhihao Dou, Yuli Zhou, Vipin Chaudhary, and Xiaotian Han. <em>arXiv preprint</em>, 2026.</span><br>
           <span class="pub-links"><a href="https://arxiv.org/pdf/2604.06111" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2604.06111" target="_blank">[arXiv]</a></span>
         </div>
@@ -399,7 +413,7 @@
           <img src="papers/crossdomain2026-thumb.png" alt="Cross-Domain RL 2026">
         </div>
         <div class="pub-text">
-          <span class="pub-title">When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning</span><br>
+          <span class="pub-venue pub-venue-alt">arXiv</span><span class="pub-title">When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning</span><br>
           <span class="pub-meta">Wang Yang, Shouren Wang, Chaoda Song, <strong>Chuang Ma</strong>, Xinpeng Li, Nengbo Wang, Kaixiong Zhou, Vipin Chaudhary, and Xiaotian Han. <em>arXiv preprint</em>, 2026.</span><br>
           <span class="pub-links"><a href="https://arxiv.org/pdf/2602.01365" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2602.01365" target="_blank">[arXiv]</a></span>
         </div>
