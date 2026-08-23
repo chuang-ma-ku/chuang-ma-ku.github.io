@@ -189,6 +189,19 @@
     .entry p { font-size: 12.5px; color: #555; margin: 0; }
 
     /* ── Tags ── */
+    .skill-row {
+      display: flex;
+      gap: 16px;
+      align-items: baseline;
+      margin-bottom: 5px;
+    }
+    .skill-row:last-child { margin-bottom: 0; }
+    .skill-label {
+      width: 186px;
+      flex-shrink: 0;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
     .tag-list { font-size: 12.5px; color: #444; line-height: 1.6; }
     .tag-list span::after { content: " · "; }
     .tag-list span:last-child::after { content: ""; }
@@ -252,6 +265,8 @@
       .pub-list li { gap: 12px; }
       .pub-thumb { width: 76px; }
       .entry-head { flex-direction: column; gap: 0; align-items: flex-start; }
+      .skill-row { flex-direction: column; gap: 0; margin-bottom: 9px; }
+      .skill-label { width: auto; }
       .entry-date { white-space: normal; }
     }
   </style>
@@ -266,6 +281,7 @@
     <a href="#talks">Talks</a>
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
+    <!-- <a href="#skills">Skills</a> -->
     <a href="#awards">Awards</a>
     <a href="#service">Service</a>
     <a href="#contact">Contact</a>
@@ -496,6 +512,25 @@
       </div>
     </div>
   </section>
+
+  <!-- Skills — 待填内容后启用（同时取消上方导航项的注释）。
+       版式：.skill-row 左标签 + .tag-list 点号分隔条目，样式已就位。
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-row">
+      <div class="skill-label">Programming &amp; Frameworks</div>
+      <div class="tag-list"><span></span></div>
+    </div>
+    <div class="skill-row">
+      <div class="skill-label">Infrastructure &amp; Engineering</div>
+      <div class="tag-list"><span></span></div>
+    </div>
+    <div class="skill-row">
+      <div class="skill-label">Languages</div>
+      <div class="tag-list"><span></span></div>
+    </div>
+  </section>
+  -->
 
   <section id="awards">
     <h2>Awards & Scholarships</h2>
