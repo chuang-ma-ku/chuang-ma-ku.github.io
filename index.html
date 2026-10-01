@@ -160,6 +160,33 @@
       margin: 2px 0 10px;
     }
     .pub-list + .pub-subhead { margin-top: 18px; }
+    .pub-others { margin: 0 0 4px; }
+    .pub-others summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
+      font-size: 12px;
+      font-weight: 700;
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .pub-others summary::-webkit-details-marker { display: none; }
+    .pub-others summary::before {
+      content: "";
+      width: 0;
+      height: 0;
+      border-left: 5px solid currentColor;
+      border-top: 4px solid transparent;
+      border-bottom: 4px solid transparent;
+      transition: transform 0.15s;
+    }
+    .pub-others[open] summary::before { transform: rotate(90deg); }
+    .pub-others summary:hover { color: #1a0dab; }
+    .pub-others[open] summary { margin-bottom: 10px; }
 
     /* ── Entries ── */
     .entry { margin-bottom: 4px; }
@@ -400,11 +427,22 @@
     <ul class="pub-list">
       <li>
         <div class="pub-thumb">
-          <img src="papers/jmo2026-thumb.png" alt="JMO benchmark">
+          <img src="papers/fedreg2026-thumb.png" alt="Head Geometry and Dynamics in Federated Regression">
         </div>
         <div class="pub-text">
-          <span class="pub-venue pub-venue-alt"><b>Under review</b></span><span class="pub-title">JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</span><br>
-          <span class="pub-meta">Qianying Liu, <strong>Chuang Ma</strong>, Chaoran Liu, Fei Cheng, and Sadao Kurohashi.</span>
+          <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">Understanding Head Geometry and Dynamics in Federated Regression through a Natural Solution Selection Rule: An Unconstrained Feature Model Analysis</span><br>
+          <span class="pub-meta"><strong>Chuang Ma</strong> and Tomoyuki Obuchi. <em>arXiv preprint</em>, 2026.</span><br>
+          <span class="pub-links"><a href="https://arxiv.org/pdf/2609.39464" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2609.39464" target="_blank">[arXiv]</a></span>
+        </div>
+      </li>
+      <li>
+        <div class="pub-thumb">
+          <img src="papers/loopmoe2026-thumb.png" alt="How to Loop MoE">
+        </div>
+        <div class="pub-text">
+          <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">How to Loop MoE: Flatten the Experts, Untie the Attention</span><br>
+          <span class="pub-meta">Shouren Wang<sup>*</sup>, <strong>Chuang Ma</strong><sup>*</sup>, Mohsen Hariri, Debargha Ganguly, Wang Yang, Xiaoqing Tong, Qianying Liu, Xiaotian Han, and Vipin Chaudhary. <em>arXiv preprint</em>, 2026.</span><br>
+          <span class="pub-links"><a href="https://arxiv.org/pdf/2609.35751" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2609.35751" target="_blank">[arXiv]</a> <a href="https://github.com/SR-A-W/how-to-loop-moe" target="_blank">[Code]</a></span>
         </div>
       </li>
       <li>
@@ -417,10 +455,6 @@
           <span class="pub-links"><a href="papers/ssrn-6746498.pdf" target="_blank">[PDF]</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6746498" target="_blank">[SSRN]</a></span>
         </div>
       </li>
-    </ul>
-
-    <h3 class="pub-subhead">Preprints</h3>
-    <ul class="pub-list">
       <li>
         <div class="pub-thumb">
           <img src="papers/agentce2026-thumb.png" alt="AgentCE-Bench">
@@ -442,6 +476,20 @@
         </div>
       </li>
     </ul>
+    <details class="pub-others">
+      <summary>Others</summary>
+      <ul class="pub-list">
+        <li>
+          <div class="pub-thumb">
+            <img src="papers/jmo2026-thumb.png" alt="JMO benchmark">
+          </div>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><b>Under review</b></span><span class="pub-title">JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</span><br>
+            <span class="pub-meta">Qianying Liu, <strong>Chuang Ma</strong>, Chaoran Liu, Fei Cheng, and Sadao Kurohashi.</span>
+          </div>
+        </li>
+      </ul>
+    </details>
   </section>
 
   <section id="talks">
