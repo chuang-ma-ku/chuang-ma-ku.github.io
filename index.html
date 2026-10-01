@@ -4,34 +4,132 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chuang Ma — Academic Homepage</title>
+  <meta name="description" content="Chuang Ma is a Ph.D. candidate at Kyoto University and a research assistant at NII LLMC, working on deep learning theory, mechanistic interpretability, and large language models. Publications, talks, curriculum vitae, and contact." />
+  <link rel="canonical" href="https://chuang-ma-ku.github.io/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)" />
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Chuang Ma — Academic Homepage" />
   <meta property="og:description" content="Ph.D. Candidate at Kyoto University. Research on deep learning theory, optimization, mechanistic interpretability, multimodal LLMs, and LLM post-training." />
   <meta property="og:url" content="https://chuang-ma-ku.github.io/" />
-  <meta property="og:image" content="https://chuang-ma-ku.github.io/photo.PNG" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://chuang-ma-ku.github.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Chuang Ma, Ph.D. Candidate at Kyoto University" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@chuangma_kyotou" />
   <meta name="twitter:title" content="Chuang Ma — Academic Homepage" />
   <meta name="twitter:description" content="Ph.D. Candidate at Kyoto University. Research on deep learning theory, optimization, mechanistic interpretability, multimodal LLMs, and LLM post-training." />
-  <meta name="twitter:image" content="https://chuang-ma-ku.github.io/photo.PNG" />
+  <meta name="twitter:image" content="https://chuang-ma-ku.github.io/og-image.png" />
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chuang Ma",
+    "url": "https://chuang-ma-ku.github.io/",
+    "image": "https://chuang-ma-ku.github.io/photo.PNG",
+    "jobTitle": "Ph.D. Candidate",
+    "email": "mailto:ma.chuang.52h@st.kyoto-u.ac.jp",
+    "affiliation": [
+      { "@type": "CollegeOrUniversity", "name": "Kyoto University", "url": "https://www.kyoto-u.ac.jp/en" },
+      { "@type": "ResearchOrganization", "name": "National Institute of Informatics", "url": "https://www.nii.ac.jp/en/" }
+    ],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Kyoto University" },
+      { "@type": "CollegeOrUniversity", "name": "Dalian University of Technology" },
+      { "@type": "CollegeOrUniversity", "name": "Ritsumeikan University" }
+    ],
+    "knowsAbout": [
+      "Deep learning theory",
+      "Optimization",
+      "Mechanistic interpretability",
+      "Multimodal large language models",
+      "LLM post-training"
+    ],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=0c2D_NAAAAAJ",
+      "https://github.com/chuang-ma-ku",
+      "https://x.com/chuangma_kyotou",
+      "https://www.linkedin.com/in/chuang-ma-421247200/",
+      "https://www.zhihu.com/people/gua-gua-gua-gua-81",
+      "https://orcid.org/0009-0003-2876-4715",
+      "https://openreview.net/profile?id=~Chuang_Ma2"
+    ]
+  }
+  </script>
 
   <style>
+    /* ── Theme tokens (light by default, dark via prefers-color-scheme) ── */
+    :root {
+      color-scheme: light dark;
+      --bg: #fff;
+      --text: #222;
+      --heading: #111;
+      --muted: #555;
+      --muted-2: #666;
+      --faint: #777;
+      --fainter: #888;
+      --link: #1a0dab;
+      --rule: #999;
+      --border: #ccc;
+      --border-light: #ddd;
+      --border-lighter: #e0e0e0;
+      --surface: #f5f5f5;
+      --badge-bg: transparent;
+      --badge-border: #d6d6e2;
+      --badge-alt-border: #e4e4e4;
+      --logo-bg: transparent;
+      --todo: #b3261e;
+      --todo-bg: rgba(179, 38, 30, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1216;
+        --text: #d6dae0;
+        --heading: #f2f4f7;
+        --muted: #a6adb6;
+        --muted-2: #9aa2ac;
+        --faint: #8a929c;
+        --fainter: #737b85;
+        --link: #8ab4f8;
+        --rule: #5b636d;
+        --border: #2d343c;
+        --border-light: #2d343c;
+        --border-lighter: #262d35;
+        --surface: #171c22;
+        --badge-bg: #e9ecf1;
+        --badge-border: #c7cdd6;
+        --badge-alt-border: #c7cdd6;
+        --logo-bg: #fff;
+        --todo: #ff8a80;
+        --todo-bg: rgba(255, 138, 128, 0.1);
+      }
+    }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       font-size: 13.5px;
-      color: #222;
+      color: var(--text);
       line-height: 1.6;
-      background: #fff;
+      background: var(--bg);
       overflow-wrap: break-word;
     }
-    a { color: #1a0dab; text-decoration: none; }
+    a { color: var(--link); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    [hidden] { display: none !important; }
+    button { font: inherit; color: inherit; }
 
     .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+    section { scroll-margin-top: 44px; }
 
     /* ── Hero ── */
     .hero {
@@ -45,31 +143,77 @@
     .hero .photo {
       width: 72px; height: 72px;
       border-radius: 50%;
-      background: #ddd;
+      background: var(--border-light);
       overflow: hidden;
       flex-shrink: 0;
     }
-    .hero .photo img { width: 100%; height: 100%; object-fit: cover; }
-    .hero h1 { font-size: 20px; color: #111; font-weight: 700; margin-bottom: 2px; }
-    .hero .subtitle { font-size: 13px; color: #666; }
+    .hero .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero h1 { font-size: 20px; color: var(--heading); font-weight: 700; margin-bottom: 2px; }
+    .hero .subtitle { font-size: 13px; color: var(--muted-2); }
+    .hero .tagline { max-width: 560px; font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+    .hero .status { font-size: 12.5px; color: var(--faint); }
+    .link-icon { width: 14px; height: 14px; vertical-align: -2px; margin-right: 3px; }
+    .link-icon.mono path { fill: var(--text); }
+    .link-icon.mono-stroke { stroke: var(--text); }
+    .hero-links {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 16px;
+      font-size: 12.5px;
+      line-height: 1.85;
+      margin-top: 2px;
+    }
+    .hero-links a { white-space: nowrap; }
+    .hero-cta { margin-top: 2px; }
+    .cv-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 6px;
+      background: var(--heading);
+      color: var(--bg);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition: opacity 0.15s;
+    }
+    .cv-button:hover { opacity: 0.88; text-decoration: none; }
+    .cv-button svg { width: 14px; height: 14px; flex-shrink: 0; }
 
     /* ── Top Bar ── */
     .topbar {
-      border-bottom: 1px solid #ccc;
+      border-bottom: 1px solid var(--border);
       padding: 8px 0;
       position: sticky;
       top: 0;
-      background: #fff;
+      background: var(--bg);
       z-index: 10;
     }
     .topbar .wrap {
+      max-width: 1000px;
       display: flex;
       justify-content: center;
-      gap: 18px;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px 16px;
       font-size: 12.5px;
     }
-    .topbar a { color: #444; }
-    .topbar a:hover { color: #1a0dab; text-decoration: none; }
+    .topbar a { color: var(--muted); padding-bottom: 1px; border-bottom: 1px solid transparent; }
+    .topbar a:hover { color: var(--link); text-decoration: none; }
+    .topbar a.active { color: var(--heading); border-bottom-color: var(--heading); }
+    .topbar .nav-cv {
+      margin-left: 4px;
+      padding: 0 8px;
+      border: 1px solid var(--heading);
+      border-radius: 4px;
+      color: var(--heading);
+      font-weight: 600;
+      line-height: 1.6;
+    }
+    .topbar .nav-cv:hover { background: var(--heading); color: var(--bg); }
 
     /* ── Main ── */
     .main { padding: 24px 0 36px; }
@@ -77,12 +221,45 @@
     section h2 {
       font-size: 15px;
       font-weight: 700;
-      color: #111;
-      border-bottom: 1px solid #999;
+      color: var(--heading);
+      border-bottom: 1px solid var(--rule);
       padding-bottom: 3px;
       margin-bottom: 10px;
       text-transform: uppercase;
       letter-spacing: 0.03em;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+    .section-head h2 { border-bottom: 0; margin-bottom: 0; }
+    .section-lead { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
+
+    /* ── Language switch (bio only) ── */
+    .lang-switch { display: inline-flex; margin-bottom: 5px; }
+    .lang-switch button {
+      background: transparent;
+      border: 1px solid var(--border-light);
+      padding: 1px 9px;
+      font-size: 11.5px;
+      line-height: 1.6;
+      color: var(--muted);
+      cursor: pointer;
+      margin-left: -1px;
+    }
+    .lang-switch button:first-child { border-radius: 4px 0 0 4px; margin-left: 0; }
+    .lang-switch button:last-child { border-radius: 0 4px 4px 0; }
+    .lang-switch button:hover { color: var(--heading); }
+    .lang-switch button.active {
+      background: var(--heading);
+      border-color: var(--heading);
+      color: var(--bg);
+      position: relative;
+      z-index: 1;
     }
 
     /* ── About ── */
@@ -93,15 +270,69 @@
       align-items: start;
     }
     .bio p { margin-bottom: 6px; }
-    .info-box { font-size: 12.5px; color: #444; }
-    .info-box dt { font-weight: 700; color: #222; margin-top: 6px; }
+    .bio[lang="ja"] {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, "Noto Sans CJK JP", sans-serif;
+      line-height: 1.75;
+    }
+    .bio[lang="zh-Hans"] {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      line-height: 1.75;
+    }
+    .info-box { font-size: 12.5px; color: var(--muted); }
+    .info-box dt { font-weight: 700; color: var(--text); margin-top: 6px; }
     .info-box dt:first-child { margin-top: 0; }
     .info-box dd { margin: 0; }
-    .link-icon { width: 14px; height: 14px; vertical-align: -2px; margin-right: 2px; }
-    .hero-links { font-size: 12.5px; line-height: 1.85; }
-    .hero-links a { margin-right: 2px; white-space: nowrap; }
+
+    /* ── Research threads ── */
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .research-card {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 14px 11px;
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      transition: border-color 0.2s;
+    }
+    .research-card:hover { border-color: var(--rule); }
+    .research-head { display: flex; align-items: baseline; gap: 8px; }
+    .research-num { font-size: 11px; color: var(--faint); letter-spacing: 0.08em; font-variant-numeric: tabular-nums; }
+    .research-card h3 { font-size: 13.5px; font-weight: 600; color: var(--heading); }
+    .research-card h3 a { color: inherit; }
+    .research-card p { font-size: 12.5px; color: var(--muted); }
+    .research-papers { list-style: none; display: grid; gap: 2px; margin-top: 2px; font-size: 12px; }
+    .research-papers a { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .research-papers a:hover { text-decoration: none; }
+    .research-papers a:hover .paper-name { text-decoration: underline; }
+    .research-papers .venue {
+      flex-shrink: 0;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
 
     /* ── Publications ── */
+    .pub-note { font-size: 12px; color: var(--faint); margin: -4px 0 8px; }
+    .pub-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .pub-filters button {
+      background: transparent;
+      border: 1px solid var(--border-light);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 11.5px;
+      line-height: 1.6;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .pub-filters button:hover { border-color: var(--rule); color: var(--heading); }
+    .pub-filters button.active { background: var(--heading); border-color: var(--heading); color: var(--bg); }
+    .pub-group + .pub-group { margin-top: 18px; }
     .pub-list { list-style: none; }
     .pub-list li {
       margin-bottom: 16px;
@@ -110,20 +341,22 @@
       align-items: start;
     }
     .pub-thumb {
+      display: block;
       width: 90px;
       flex-shrink: 0;
-      border: 1px solid #ddd;
-      background: #f5f5f5;
+      border: 1px solid var(--border-light);
+      background: var(--surface);
       aspect-ratio: 0.707;
       overflow: hidden;
     }
-    .pub-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    a.pub-thumb:hover { border-color: var(--rule); }
+    .pub-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .pub-thumb-placeholder {
       width: 100%; height: 100%;
       display: flex; align-items: center; justify-content: center;
-      font-size: 11px; color: #aaa; text-align: center; line-height: 1.3;
+      font-size: 11px; color: var(--fainter); text-align: center; line-height: 1.3;
     }
-    .pub-text { min-width: 0; }
+    .pub-text { min-width: 0; flex: 1; }
     .pub-title { font-weight: 600; }
     .pub-venue {
       display: inline-flex;
@@ -132,8 +365,9 @@
       margin-right: 8px;
       height: 15px;
       padding: 0 5px;
-      border: 1px solid #d6d6e2;
+      border: 1px solid var(--badge-border);
       border-radius: 3px;
+      background: var(--badge-bg);
       vertical-align: 1px;
       white-space: nowrap;
     }
@@ -144,9 +378,9 @@
       letter-spacing: 0.03em;
       color: #1a0dab;
     }
-    .pub-venue-alt { border-color: #e4e4e4; }
-    .pub-venue-alt b { color: #888; }
-    .pub-meta { font-size: 12.5px; color: #555; }
+    .pub-venue-alt { border-color: var(--badge-alt-border); }
+    .pub-venue-alt b { color: #777; }
+    .pub-meta { font-size: 12.5px; color: var(--muted); }
     .pub-meta em { font-style: italic; }
     .pub-meta sup { line-height: 0; }
     .pub-links { font-size: 12px; }
@@ -154,12 +388,38 @@
     .pub-subhead {
       font-size: 12px;
       font-weight: 700;
-      color: #555;
+      color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.05em;
       margin: 2px 0 10px;
     }
-    .pub-list + .pub-subhead { margin-top: 18px; }
+    .bibtex {
+      position: relative;
+      margin: 6px 0 2px;
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      background: var(--surface);
+    }
+    .bibtex pre {
+      margin: 0;
+      padding: 8px 70px 8px 10px;
+      font: 11px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--text);
+      overflow-x: auto;
+      white-space: pre;
+    }
+    .bib-copy {
+      position: absolute;
+      top: 6px; right: 6px;
+      border: 1px solid var(--border-light);
+      border-radius: 3px;
+      background: var(--bg);
+      padding: 1px 8px;
+      font-size: 11px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .bib-copy:hover { color: var(--heading); border-color: var(--rule); }
     .pub-others { margin: 0 0 4px; }
     .pub-others summary {
       display: inline-flex;
@@ -170,7 +430,7 @@
       user-select: none;
       font-size: 12px;
       font-weight: 700;
-      color: #555;
+      color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
@@ -185,11 +445,12 @@
       transition: transform 0.15s;
     }
     .pub-others[open] summary::before { transform: rotate(90deg); }
-    .pub-others summary:hover { color: #1a0dab; }
+    .pub-others summary:hover { color: var(--link); }
     .pub-others[open] summary { margin-bottom: 10px; }
 
     /* ── Entries ── */
     .entry { margin-bottom: 4px; }
+    #talks .entry { margin-bottom: 8px; }
     .entry-with-logo {
       display: flex;
       gap: 6px;
@@ -203,6 +464,8 @@
       object-fit: contain;
       position: relative;
       top: 2px;
+      background: var(--logo-bg);
+      border-radius: 3px;
     }
     .entry-head {
       display: flex;
@@ -211,11 +474,13 @@
       gap: 8px;
     }
     .entry-head h3 { font-size: 13.5px; font-weight: 600; }
-    .entry-note { font-weight: 400; color: #555; }
-    .entry-date { font-size: 12px; color: #777; white-space: nowrap; }
-    .entry p { font-size: 12.5px; color: #555; margin: 0; }
+    .entry-note { font-weight: 400; color: var(--muted); }
+    .entry-date { font-size: 12px; color: var(--faint); white-space: nowrap; }
+    .entry p { font-size: 12.5px; color: var(--muted); margin: 0; }
+    .entry-links { font-size: 12px; }
+    .entry-links a { margin-right: 8px; }
 
-    /* ── Tags ── */
+    /* ── Tags (Skills) ── */
     .skill-row {
       display: flex;
       gap: 16px;
@@ -229,18 +494,17 @@
       font-size: 13.5px;
       font-weight: 600;
     }
-    .tag-list { font-size: 12.5px; color: #444; line-height: 1.6; }
+    .tag-list { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
     .tag-list span::after { content: " · "; }
     .tag-list span:last-child::after { content: ""; }
 
     /* ── News ── */
     .news-list {
-      max-height: 120px;
-      overflow-y: auto;
       font-size: 12.5px;
-      border: 1px solid #e0e0e0;
+      border: 1px solid var(--border-lighter);
       padding: 8px 10px;
     }
+    .news-list.collapsed .news-item:nth-child(n + 9) { display: none; }
     .news-item {
       display: flex;
       gap: 10px;
@@ -248,99 +512,166 @@
     }
     .news-item:last-child { margin-bottom: 0; }
     .news-date {
-      color: #777;
+      color: var(--faint);
       white-space: nowrap;
       flex-shrink: 0;
       min-width: 70px;
     }
-
-    /* ── Social Card ── */
-    .social-card {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      padding: 12px 16px;
-      text-decoration: none;
-      color: #222;
-      font-size: 13px;
-      transition: border-color 0.2s;
+    .news-toggle {
+      display: inline-block;
+      margin-top: 6px;
+      background: none;
+      border: 0;
+      padding: 0;
+      font-size: 12px;
+      color: var(--link);
+      cursor: pointer;
     }
-    .social-card:hover { border-color: #999; text-decoration: none; }
-    .social-card .social-icon { font-size: 20px; flex-shrink: 0; }
-    .social-card .social-info { line-height: 1.4; }
-    .social-card .social-name { font-weight: 600; }
-    .social-card .social-handle { color: #666; font-size: 12px; }
-    .social-cards { display: flex; flex-wrap: wrap; gap: 10px; }
+    .news-toggle:hover { text-decoration: underline; }
+
+    /* ── TODO markers: remove once the content is filled in ── */
+    .todo {
+      display: inline-block;
+      padding: 0 5px;
+      border: 1px dashed var(--todo);
+      border-radius: 3px;
+      background: var(--todo-bg);
+      color: var(--todo);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      line-height: 1.6;
+      vertical-align: 1px;
+      white-space: nowrap;
+    }
 
     /* ── Footer ── */
     footer {
       text-align: center;
       padding: 16px;
       font-size: 11px;
-      color: #aaa;
-      border-top: 1px solid #ccc;
+      color: var(--fainter);
+      border-top: 1px solid var(--border);
     }
 
     @media (max-width: 640px) {
       .wrap { padding: 0 16px; }
       .topbar { position: static; padding: 7px 0; }
-      .topbar .wrap { flex-wrap: wrap; gap: 9px 16px; font-size: 12.5px; }
+      .topbar .wrap { gap: 9px 16px; }
       .about-grid { grid-template-columns: 1fr; gap: 14px; }
-      .news-list { max-height: 200px; }
+      .research-grid { grid-template-columns: 1fr; }
       .pub-list li { gap: 12px; }
       .pub-thumb { width: 76px; }
       .entry-head { flex-direction: column; gap: 0; align-items: flex-start; }
       .skill-row { flex-direction: column; gap: 0; margin-bottom: 9px; }
       .skill-label { width: auto; }
       .entry-date { white-space: normal; }
+      .section-head { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .todo { white-space: normal; }
+    }
+
+    /* ── Print: a clean, CV-like paper version ── */
+    @media print {
+      @page { margin: 16mm; }
+      html { scroll-behavior: auto; }
+      body { font-size: 10.5pt; color: #000; background: #fff; }
+      a { color: #000; }
+      .topbar, .hero-links, .hero-cta, .lang-switch, .pub-filters, .bib-toggle, .bibtex,
+      .news-toggle, .todo, .pub-thumb, .pub-others summary, .section-lead { display: none !important; }
+      .wrap { max-width: none; padding: 0; }
+      .hero { padding: 0 0 10px; }
+      .hero .photo { width: 56px; height: 56px; }
+      section { margin-bottom: 16px; }
+      section h2, .section-head, .pub-subhead { break-after: avoid; }
+      .pub-list li, .entry, .entry-with-logo, .research-card, .news-item, .skill-row { break-inside: avoid; }
+      .news-list { border: 0; padding: 0; }
+      .news-list.collapsed .news-item { display: flex !important; }
+      .pub-venue { background: transparent; }
+      .pub-venue b, .pub-venue-alt b { color: #000; }
+      .pub-meta, .entry p, .info-box, .research-card p, .tag-list, .news-date, .entry-date { color: #333; }
     }
   </style>
 </head>
 <body>
 
-<nav class="topbar">
+<nav class="topbar" aria-label="Sections">
   <div class="wrap">
     <a href="#about">About</a>
+    <a href="#research">Research</a>
     <a href="#news">News</a>
     <a href="#publications">Publications</a>
     <a href="#talks">Talks</a>
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
-    <!-- <a href="#skills">Skills</a> -->
+    <a href="#skills">Skills</a>
     <a href="#awards">Awards</a>
     <a href="#service">Service</a>
     <a href="#contact">Contact</a>
+    <a href="cv.pdf" target="_blank" rel="noopener" class="nav-cv">Curriculum Vitae</a>
   </div>
 </nav>
 
-<div class="hero wrap">
-  <div class="photo"><img src="photo.PNG" alt="Chuang Ma"></div>
+<header class="hero wrap">
+  <div class="photo"><img src="photo.PNG" alt="Chuang Ma" width="72" height="72"></div>
   <h1>Chuang Ma</h1>
   <p class="subtitle">Ph.D. Candidate, Kyoto University</p>
-  <p class="hero-links">
-    <a href="https://scholar.google.com/citations?user=0c2D_NAAAAAJ" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#4285F4" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.978 0-5.548 1.749-6.758 4.269z"/><path fill="#356AC3" d="M12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a> ·
-    <a href="https://github.com/chuang-ma-ku" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#333" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12 24 5.37 18.63 0 12 0z"/></svg>GitHub</a> ·
-    <a href="https://x.com/chuangma_kyotou" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#000" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X (formerly Twitter)</a> ·
-    <a href="https://www.linkedin.com/in/chuang-ma-421247200/" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a> ·
-    <a href="https://www.zhihu.com/people/gua-gua-gua-gua-81" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#0084FF" d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg>Zhihu</a>
+  <p class="tagline">I study how neural networks organize what they learn, from the geometry of representations in theory to the mechanisms behind reasoning in multimodal LLMs.</p>
+  <!-- TODO: enable this line when on the job market.
+  <p class="status">Expected graduation: Mar. 2027 &middot; Open to postdoc and research positions.</p>
+  -->
+  <ul class="hero-links">
+    <li><a href="https://scholar.google.com/citations?user=0c2D_NAAAAAJ" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#4285F4" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.978 0-5.548 1.749-6.758 4.269z"/><path fill="#356AC3" d="M12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a></li>
+    <li><a href="https://github.com/chuang-ma-ku" target="_blank"><svg class="link-icon mono" viewBox="0 0 24 24"><path fill="#333" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12 24 5.37 18.63 0 12 0z"/></svg>GitHub</a></li>
+    <li><a href="https://x.com/chuangma_kyotou" target="_blank"><svg class="link-icon mono" viewBox="0 0 24 24"><path fill="#000" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X (formerly Twitter)</a></li>
+    <li><a href="https://www.linkedin.com/in/chuang-ma-421247200/" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
+    <li><a href="https://www.zhihu.com/people/gua-gua-gua-gua-81" target="_blank"><svg class="link-icon" viewBox="0 0 24 24"><path fill="#0084FF" d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg>Zhihu</a></li>
+    <li><a href="https://orcid.org/0009-0003-2876-4715" target="_blank"><svg class="link-icon" viewBox="0 0 256 256"><path fill="#A6CE39" d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z"/><path fill="#fff" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>ORCID</a></li>
+    <li><a href="https://openreview.net/profile?id=~Chuang_Ma2" target="_blank"><svg class="link-icon mono-stroke" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>OpenReview</a></li>
+    <li><a href="mailto:ma.chuang.52h@st.kyoto-u.ac.jp"><svg class="link-icon mono-stroke" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a></li>
+  </ul>
+  <p class="hero-cta">
+    <a class="cv-button" href="cv.pdf" download="Chuang_Ma_Curriculum_Vitae.pdf" type="application/pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>Download Curriculum Vitae (PDF)</a>
   </p>
-</div>
+</header>
 
-<div class="main wrap">
+<main class="main wrap">
 
   <section id="about">
-    <h2>About</h2>
+    <div class="section-head">
+      <h2>About</h2>
+      <div class="lang-switch" role="group" aria-label="Bio language">
+        <button type="button" data-lang="en" class="active" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
+        <button type="button" data-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+      </div>
+    </div>
     <div class="about-grid">
-      <div class="bio">
-        <p>
-          I am a Ph.D. candidate in Informatics at the <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">Mathematical Information Systems Group</a>, <a href="https://www.sys.i.kyoto-u.ac.jp/en/index.html" target="_blank">System Science course</a>, <a href="https://www.i.kyoto-u.ac.jp/en/" target="_blank">Graduate School of Informatics</a>, <a href="https://www.kyoto-u.ac.jp/en" target="_blank">Kyoto University</a>, advised by Prof. <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">Toshiyuki Tanaka</a> and Prof. <a href="https://researchmap.jp/tobuchi?lang=en" target="_blank">Tomoyuki Obuchi</a>.
-          I am also a Research Assistant at the <a href="https://llmc.nii.ac.jp/en/" target="_blank">Research and Development Center for Large Language Models (LLMC)</a>, <a href="https://www.nii.ac.jp/en/" target="_blank">National Institute of Informatics (NII)</a>, where I work under the guidance of Dr. Qianying Liu and Prof. Akiko Aizawa.
-        </p>
-        <p>
-          I received my Master of Informatics from the same group and advisors at Kyoto University. Before that, I earned my Bachelor of Engineering in Software Engineering from Dalian University of Technology (Dual Degree: Bachelor of Science in Information Science, Ritsumeikan University), advised by Prof. Tadahiro Taniguchi.
-        </p>
+      <div class="bio-wrap">
+        <div class="bio" data-lang="en" lang="en">
+          <p>
+            I am a Ph.D. candidate in Informatics at the <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">Mathematical Information Systems Group</a>, <a href="https://www.sys.i.kyoto-u.ac.jp/en/index.html" target="_blank">System Science course</a>, <a href="https://www.i.kyoto-u.ac.jp/en/" target="_blank">Graduate School of Informatics</a>, <a href="https://www.kyoto-u.ac.jp/en" target="_blank">Kyoto University</a>, advised by Prof. <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">Toshiyuki Tanaka</a> and Prof. <a href="https://researchmap.jp/tobuchi?lang=en" target="_blank">Tomoyuki Obuchi</a>.
+            I am also a Research Assistant at the <a href="https://llmc.nii.ac.jp/en/" target="_blank">Research and Development Center for Large Language Models (LLMC)</a>, <a href="https://www.nii.ac.jp/en/" target="_blank">National Institute of Informatics (NII)</a>, where I work under the guidance of Dr. Qianying Liu and Prof. Akiko Aizawa.
+          </p>
+          <p>
+            I received my Master of Informatics from the same group and advisors at Kyoto University. Before that, I earned my Bachelor of Engineering in Software Engineering from Dalian University of Technology (Dual Degree: Bachelor of Science in Information Science, Ritsumeikan University), advised by Prof. Tadahiro Taniguchi.
+          </p>
+        </div>
+        <div class="bio" data-lang="ja" lang="ja" hidden>
+          <p>
+            <a href="https://www.kyoto-u.ac.jp/ja" target="_blank">京都大学</a>大学院<a href="https://www.i.kyoto-u.ac.jp/" target="_blank">情報学研究科</a><a href="https://www.sys.i.kyoto-u.ac.jp/" target="_blank">システム科学コース</a> <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">情報数理システム分野</a>の博士後期課程に在籍し、<a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">田中利幸</a>教授と<a href="https://researchmap.jp/tobuchi" target="_blank">小渕智之</a>准教授の指導を受けています。また、<a href="https://www.nii.ac.jp/" target="_blank">国立情報学研究所（NII）</a><a href="https://llmc.nii.ac.jp/" target="_blank">大規模言語モデル研究開発センター（LLMC）</a>のリサーチアシスタントとして、Qianying Liu 博士と相澤彰子教授のもとで研究に取り組んでいます。
+          </p>
+          <p>
+            修士（情報学）は、京都大学の同じ研究室・同じ指導教員のもとで取得しました。それ以前は、大連理工大学でソフトウェア工学を専攻して学士（工学）を取得するとともに、立命館大学とのダブルディグリー・プログラムにより情報科学の学士（理学）を取得し、谷口忠大教授の指導を受けました。
+          </p>
+        </div>
+        <div class="bio" data-lang="zh" lang="zh-Hans" hidden>
+          <p>
+            我目前是<a href="https://www.kyoto-u.ac.jp/en" target="_blank">京都大学</a><a href="https://www.i.kyoto-u.ac.jp/en/" target="_blank">信息学研究科</a><a href="https://www.sys.i.kyoto-u.ac.jp/en/index.html" target="_blank">系统科学专业</a><a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">信息数理系统研究室</a>的博士生，导师为<a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">田中利幸</a>教授与<a href="https://researchmap.jp/tobuchi?lang=en" target="_blank">小渕智之</a>副教授。同时，我在<a href="https://www.nii.ac.jp/en/" target="_blank">国立信息学研究所（NII）</a><a href="https://llmc.nii.ac.jp/en/" target="_blank">大语言模型研发中心（LLMC）</a>担任研究助理，在 Qianying Liu 博士与相泽彰子教授的指导下开展研究。
+          </p>
+          <p>
+            我在京都大学同一研究室、同一导师的指导下获得信息学硕士学位。此前，我在大连理工大学获得软件工程专业工学学士学位，并通过与立命馆大学的双学位项目获得信息科学理学学士学位，本科期间师从谷口忠大教授。
+          </p>
+        </div>
       </div>
       <dl class="info-box">
         <dt>Interests</dt>
@@ -349,9 +680,51 @@
     </div>
   </section>
 
+  <section id="research">
+    <h2>Research</h2>
+    <p class="section-lead">My work connects the theory of learned representations with how modern LLMs behave inside. It runs along four threads; click a thread to filter the publication list.</p>
+    <div class="research-grid">
+      <article class="research-card">
+        <div class="research-head"><span class="research-num">01</span><h3><a class="research-card-link" href="#publications" data-topic="theory">Geometry of learned representations</a></h3></div>
+        <p>Unconstrained feature models as a lens on the structure that optimal features and heads take: neural collapse under ordinal and imbalanced objectives, and head dynamics in federated regression.</p>
+        <ul class="research-papers">
+          <li><a href="#pub-neurips2025"><span class="paper-name">Neural collapse in cumulative link models</span><span class="venue">NeurIPS 2025</span></a></li>
+          <li><a href="#pub-fedreg2026"><span class="paper-name">Head geometry and dynamics in federated regression</span><span class="venue">arXiv 2026</span></a></li>
+        </ul>
+      </article>
+      <article class="research-card">
+        <div class="research-head"><span class="research-num">02</span><h3><a class="research-card-link" href="#publications" data-topic="interpretability">Mechanistic interpretability of multimodal LLMs</a></h3></div>
+        <p>Locating where spatial reasoning in multimodal LLMs goes wrong, and diagnosing lexical biases at the level of internal mechanisms rather than outputs alone.</p>
+        <ul class="research-papers">
+          <li><a href="#pub-emnlp2026"><span class="paper-name">Mechanistic diagnostics of spatial lexical bias</span><span class="venue">EMNLP 2026</span></a></li>
+        </ul>
+      </article>
+      <article class="research-card">
+        <div class="research-head"><span class="research-num">03</span><h3><a class="research-card-link" href="#publications" data-topic="training">LLM training &amp; reasoning</a></h3></div>
+        <p>Architectures and training recipes for reasoning models: separating thinking modes, looping sparse mixture-of-experts, and understanding cross-domain effects in reinforcement learning.</p>
+        <ul class="research-papers">
+          <li><a href="#pub-colm2026"><span class="paper-name">Path-Lock Expert</span><span class="venue">COLM 2026</span></a></li>
+          <li><a href="#pub-loopmoe2026"><span class="paper-name">How to Loop MoE</span><span class="venue">arXiv 2026</span></a></li>
+          <li><a href="#pub-crossdomain2026"><span class="paper-name">Cross-domain effects in RL for reasoning</span><span class="venue">arXiv 2026</span></a></li>
+        </ul>
+      </article>
+      <article class="research-card">
+        <div class="research-head"><span class="research-num">04</span><h3><a class="research-card-link" href="#publications" data-topic="benchmarks">Benchmarks &amp; agents</a></h3></div>
+        <p>Measuring what models can do: mathematical reasoning on Japanese olympiad problems, configurable agent evaluation, and a lifecycle view of agent skills.</p>
+        <ul class="research-papers">
+          <li><a href="#pub-jmo2026"><span class="paper-name">JMO benchmark</span><span class="venue">Under review</span></a></li>
+          <li><a href="#pub-agentce2026"><span class="paper-name">AgentCE-Bench</span><span class="venue">arXiv 2026</span></a></li>
+          <li><a href="#pub-agentskills2026"><span class="paper-name">Survey on agent skills for LLMs</span><span class="venue">SSRN 2026</span></a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
   <section id="news">
     <h2>News</h2>
     <div class="news-list">
+      <div class="news-item"><span class="news-date">2026/09/30</span><span>New first-author preprint on head geometry and dynamics in federated regression, analyzed with an unconstrained feature model, posted on arXiv. <a href="https://arxiv.org/abs/2609.39464" target="_blank">[link]</a></span></div>
+      <div class="news-item"><span class="news-date">2026/09/28</span><span>New co-first-author preprint on how to loop mixture-of-experts models (How to Loop MoE) posted on arXiv. <a href="https://arxiv.org/abs/2609.35751" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/08/22</span><span>First-author paper on mechanistic diagnostics of spatial lexical bias in multimodal large language models accepted to the <a href="https://2026.emnlp.org/" target="_blank"><strong>EMNLP 2026</strong></a> Main Conference, to be held in Budapest in October. <a href="https://arxiv.org/abs/2606.01914" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/08/04</span><span>Submitted a second-author paper to the <a href="https://aclrollingreview.org/" target="_blank">ACL Rolling Review</a> August 2026 cycle.</span></div>
       <div class="news-item"><span class="news-date">2026/08/03</span><span>Committed a first-author paper to <a href="https://2026.emnlp.org/" target="_blank">EMNLP 2026</a>.</span></div>
@@ -384,124 +757,277 @@
       <div class="news-item"><span class="news-date">2022/04/01</span><span>Started M.S. in <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">Mathematical Information Systems Group</a> at <a href="https://www.i.kyoto-u.ac.jp/en/" target="_blank">Graduate School of Informatics</a>, Kyoto University, advised by Prof. <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">Toshiyuki Tanaka</a> and Prof. <a href="https://researchmap.jp/tobuchi?lang=en" target="_blank">Tomoyuki Obuchi</a>.</span></div>
       <div class="news-item"><span class="news-date">2021/09/27</span><span>Received B.S. in Information Science from Ritsumeikan University and B.E. in Software Engineering from Dalian University of Technology.</span></div>
     </div>
+    <button type="button" class="news-toggle" aria-expanded="false">Show all updates</button>
   </section>
 
   <section id="publications">
     <h2>Publications</h2>
+    <p class="pub-note">* Equal contribution.</p>
+    <div class="pub-filters" role="group" aria-label="Filter publications by topic">
+      <button type="button" data-topic="all" class="active" aria-pressed="true">All</button>
+      <button type="button" data-topic="theory" aria-pressed="false">Theory</button>
+      <button type="button" data-topic="interpretability" aria-pressed="false">Interpretability</button>
+      <button type="button" data-topic="training" aria-pressed="false">LLM training &amp; reasoning</button>
+      <button type="button" data-topic="benchmarks" aria-pressed="false">Benchmarks &amp; agents</button>
+    </div>
 
-    <h3 class="pub-subhead">Published</h3>
-    <ul class="pub-list">
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/neurips2025-thumb.png" alt="NeurIPS 2025">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue"><img src="logos/venues/neurips.png" alt=""><b>NeurIPS 2025</b></span><span class="pub-title">Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model</span><br>
-          <span class="pub-meta"><strong>Chuang Ma</strong>, Tomoyuki Obuchi, and Toshiyuki Tanaka. <strong><em>Advances in Neural Information Processing Systems (NeurIPS)</em>, 2025, Poster.</strong></span><br>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2506.05801" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2506.05801" target="_blank">[arXiv]</a> <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/93da65de953f738e7160ef1125e288d1-Abstract-Conference.html" target="_blank">[Proceedings]</a> <a href="https://openreview.net/forum?id=pjTbFuv9ET" target="_blank">[OpenReview]</a> <a href="https://neurips.cc/virtual/2025/loc/san-diego/poster/115928" target="_blank">[Video]</a> <a href="https://neurips.cc/media/neurips-2025/Slides/115928.pdf" target="_blank">[Slides]</a> <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202025/115928.png" target="_blank">[Poster]</a></span>
-        </div>
-      </li>
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/mechanistic2026-thumb.png" alt="Mechanistic Diagnostics of Spatial Lexical Bias">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue"><img src="logos/venues/acl.png" alt=""><b>EMNLP 2026</b></span><span class="pub-title">Mechanistic Diagnostics of Spatial Lexical Bias in Multimodal Large Language Model Spatial Reasoning</span><br>
-          <span class="pub-meta"><strong>Chuang Ma</strong>, Qianying Liu, Tomoyuki Obuchi, Fei Cheng, Wang Yang, Sudong Cai, Shuyuan Zheng, Akiko Aizawa, and Sadao Kurohashi. <strong><em>Conference on Empirical Methods in Natural Language Processing (EMNLP)</em>, 2026, Main Conference.</strong></span><br>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2606.01914" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2606.01914" target="_blank">[arXiv]</a></span>
-        </div>
-      </li>
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/pathlock2026-thumb.png" alt="Path-Lock Expert">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue"><img src="logos/venues/colm.png" alt=""><b>COLM 2026</b></span><span class="pub-title">Path-Lock Expert: Separating Reasoning Mode in Hybrid Thinking via Architecture-Level Separation</span><br>
-          <span class="pub-meta">Shouren Wang<sup>*</sup>, Wang Yang<sup>*</sup>, <strong>Chuang Ma</strong>, Debargha Ganguly, Vikash Singh, Chaoda Song, Xinpeng Li, Xianxuan Long, Vipin Chaudhary, and Xiaotian Han. <strong><em>Conference on Language Modeling (COLM)</em>, 2026, Poster.</strong></span><br>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2604.27201" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2604.27201" target="_blank">[arXiv]</a> <a href="https://openreview.net/forum?id=vifGxn9AUq" target="_blank">[OpenReview]</a> <a href="https://github.com/SR-A-W/path-lock-expert" target="_blank">[Code]</a></span>
-        </div>
-      </li>
-    </ul>
-
-    <h3 class="pub-subhead">Under Review</h3>
-    <ul class="pub-list">
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/fedreg2026-thumb.png" alt="Head Geometry and Dynamics in Federated Regression">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">Understanding Head Geometry and Dynamics in Federated Regression through a Natural Solution Selection Rule: An Unconstrained Feature Model Analysis</span><br>
-          <span class="pub-meta"><strong>Chuang Ma</strong> and Tomoyuki Obuchi. <em>arXiv preprint</em>, 2026.</span><br>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2609.39464" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2609.39464" target="_blank">[arXiv]</a></span>
-        </div>
-      </li>
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/loopmoe2026-thumb.png" alt="How to Loop MoE">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">How to Loop MoE: Flatten the Experts, Untie the Attention</span><br>
-          <span class="pub-meta">Shouren Wang<sup>*</sup>, <strong>Chuang Ma</strong><sup>*</sup>, Mohsen Hariri, Debargha Ganguly, Wang Yang, Xiaoqing Tong, Qianying Liu, Xiaotian Han, and Vipin Chaudhary. <em>arXiv preprint</em>, 2026.</span><br>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2609.35751" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2609.35751" target="_blank">[arXiv]</a> <a href="https://github.com/SR-A-W/how-to-loop-moe" target="_blank">[Code]</a></span>
-        </div>
-      </li>
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/agentskills2026-thumb.png" alt="A Survey on Agent Skills for LLMs">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue pub-venue-alt"><img src="logos/venues/ssrn.png" alt="SSRN"></span><span class="pub-title">A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems</span><br>
-          <span class="pub-meta">Wang Yang, Chaoda Song, Xinpeng Li, Shouren Wang, Nengbo Wang, Yanyan Zhang, <strong>Chuang Ma</strong>, Debargha Ganguly, Vikash Singh, Shuai Xu, Jing Ma, Yu Yin, Vipin Chaudhary, and Xiaotian Han. <em>SSRN preprint</em>, 2026.</span><br>
-          <span class="pub-links"><a href="papers/ssrn-6746498.pdf" target="_blank">[PDF]</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6746498" target="_blank">[SSRN]</a></span>
-        </div>
-      </li>
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/agentce2026-thumb.png" alt="AgentCE-Bench">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">AgentCE-Bench: Agent Configurable Evaluation with Scalable Horizons and Controllable Difficulty under Lightweight Environments</span><br>
-          <span class="pub-meta">Wang Yang, Chaoda Song, Xinpeng Li, Debargha Ganguly, <strong>Chuang Ma</strong>, Shouren Wang, Zhihao Dou, Yuli Zhou, Vipin Chaudhary, and Xiaotian Han. <em>arXiv preprint</em>, 2026.</span><br>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2604.06111" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2604.06111" target="_blank">[arXiv]</a></span>
-        </div>
-      </li>
-      <li>
-        <div class="pub-thumb">
-          <img src="papers/crossdomain2026-thumb.png" alt="Cross-Domain RL 2026">
-        </div>
-        <div class="pub-text">
-          <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning</span><br>
-          <span class="pub-meta">Wang Yang, Shouren Wang, Chaoda Song, <strong>Chuang Ma</strong>, Xinpeng Li, Nengbo Wang, Kaixiong Zhou, Vipin Chaudhary, and Xiaotian Han. <em>arXiv preprint</em>, 2026.</span><br>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2602.01365" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2602.01365" target="_blank">[arXiv]</a></span>
-        </div>
-      </li>
-    </ul>
-    <details class="pub-others">
-      <summary>Others</summary>
+    <div class="pub-group">
+      <h3 class="pub-subhead">Published</h3>
       <ul class="pub-list">
-        <li>
-          <div class="pub-thumb">
-            <img src="papers/jmo2026-thumb.png" alt="JMO benchmark">
-          </div>
+        <li id="pub-neurips2025" data-topics="theory">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2506.05801" target="_blank" aria-label="PDF: Neural Collapse in Cumulative Link Models for Ordinal Regression">
+            <img src="papers/neurips2025-thumb.png" alt="" width="90" height="127">
+          </a>
           <div class="pub-text">
-            <span class="pub-venue pub-venue-alt"><b>Under review</b></span><span class="pub-title">JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</span><br>
-            <span class="pub-meta">Qianying Liu, <strong>Chuang Ma</strong>, Chaoran Liu, Fei Cheng, and Sadao Kurohashi.</span>
+            <span class="pub-venue"><img src="logos/venues/neurips.png" alt=""><b>NeurIPS 2025</b></span><span class="pub-title">Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model</span><br>
+            <span class="pub-meta"><strong>Chuang Ma</strong>, Tomoyuki Obuchi, and Toshiyuki Tanaka. <strong><em>Advances in Neural Information Processing Systems (NeurIPS)</em>, 2025, Poster.</strong></span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2506.05801" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2506.05801" target="_blank">[arXiv]</a> <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/93da65de953f738e7160ef1125e288d1-Abstract-Conference.html" target="_blank">[Proceedings]</a> <a href="https://openreview.net/forum?id=pjTbFuv9ET" target="_blank">[OpenReview]</a> <a href="https://neurips.cc/virtual/2025/loc/san-diego/poster/115928" target="_blank">[Video]</a> <a href="https://neurips.cc/media/neurips-2025/Slides/115928.pdf" target="_blank">[Slides]</a> <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202025/115928.png" target="_blank">[Poster]</a> <a href="#" class="bib-toggle" aria-controls="bib-neurips2025" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-neurips2025" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@inproceedings{ma2025neuralcollapse,
+  title     = {Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model},
+  author    = {Ma, Chuang and Obuchi, Tomoyuki and Tanaka, Toshiyuki},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume    = {38},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2506.05801}
+}</pre>
+            </div>
+          </div>
+        </li>
+        <li id="pub-emnlp2026" data-topics="interpretability">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2606.01914" target="_blank" aria-label="PDF: Mechanistic Diagnostics of Spatial Lexical Bias">
+            <img src="papers/mechanistic2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue"><img src="logos/venues/acl.png" alt=""><b>EMNLP 2026</b></span><span class="pub-title">Mechanistic Diagnostics of Spatial Lexical Bias in Multimodal Large Language Model Spatial Reasoning</span><br>
+            <span class="pub-meta"><strong>Chuang Ma</strong>, Qianying Liu, Tomoyuki Obuchi, Fei Cheng, Wang Yang, Sudong Cai, Shuyuan Zheng, Akiko Aizawa, and Sadao Kurohashi. <strong><em>Conference on Empirical Methods in Natural Language Processing (EMNLP)</em>, 2026, Main Conference.</strong></span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2606.01914" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2606.01914" target="_blank">[arXiv]</a> <a href="#" class="bib-toggle" aria-controls="bib-emnlp2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-emnlp2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@inproceedings{ma2026mechanistic,
+  title     = {Mechanistic Diagnostics of Spatial Lexical Bias in Multimodal Large Language Model Spatial Reasoning},
+  author    = {Ma, Chuang and Liu, Qianying and Obuchi, Tomoyuki and Cheng, Fei and Yang, Wang and Cai, Sudong and Zheng, Shuyuan and Aizawa, Akiko and Kurohashi, Sadao},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  year      = {2026},
+  note      = {To appear},
+  url       = {https://arxiv.org/abs/2606.01914}
+}</pre>
+            </div>
+          </div>
+        </li>
+        <li id="pub-colm2026" data-topics="training">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2604.27201" target="_blank" aria-label="PDF: Path-Lock Expert">
+            <img src="papers/pathlock2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue"><img src="logos/venues/colm.png" alt=""><b>COLM 2026</b></span><span class="pub-title">Path-Lock Expert: Separating Reasoning Mode in Hybrid Thinking via Architecture-Level Separation</span><br>
+            <span class="pub-meta">Shouren Wang<sup>*</sup>, Wang Yang<sup>*</sup>, <strong>Chuang Ma</strong>, Debargha Ganguly, Vikash Singh, Chaoda Song, Xinpeng Li, Xianxuan Long, Vipin Chaudhary, and Xiaotian Han. <strong><em>Conference on Language Modeling (COLM)</em>, 2026, Poster.</strong></span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2604.27201" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2604.27201" target="_blank">[arXiv]</a> <a href="https://openreview.net/forum?id=vifGxn9AUq" target="_blank">[OpenReview]</a> <a href="https://github.com/SR-A-W/path-lock-expert" target="_blank">[Code]</a> <a href="#" class="bib-toggle" aria-controls="bib-colm2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-colm2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@inproceedings{wang2026pathlock,
+  title     = {Path-Lock Expert: Separating Reasoning Mode in Hybrid Thinking via Architecture-Level Separation},
+  author    = {Wang, Shouren and Yang, Wang and Ma, Chuang and Ganguly, Debargha and Singh, Vikash and Song, Chaoda and Li, Xinpeng and Long, Xianxuan and Chaudhary, Vipin and Han, Xiaotian},
+  booktitle = {Conference on Language Modeling (COLM)},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=vifGxn9AUq}
+}</pre>
+            </div>
           </div>
         </li>
       </ul>
-    </details>
+    </div>
+
+    <div class="pub-group">
+      <h3 class="pub-subhead">Under Review</h3>
+      <ul class="pub-list">
+        <li id="pub-fedreg2026" data-topics="theory">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2609.39464" target="_blank" aria-label="PDF: Understanding Head Geometry and Dynamics in Federated Regression">
+            <img src="papers/fedreg2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">Understanding Head Geometry and Dynamics in Federated Regression through a Natural Solution Selection Rule: An Unconstrained Feature Model Analysis</span><br>
+            <span class="pub-meta"><strong>Chuang Ma</strong> and Tomoyuki Obuchi. <em>arXiv preprint</em>, 2026.</span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2609.39464" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2609.39464" target="_blank">[arXiv]</a> <a href="#" class="bib-toggle" aria-controls="bib-fedreg2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-fedreg2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@misc{ma2026headgeometry,
+  title         = {Understanding Head Geometry and Dynamics in Federated Regression through a Natural Solution Selection Rule: An Unconstrained Feature Model Analysis},
+  author        = {Ma, Chuang and Obuchi, Tomoyuki},
+  year          = {2026},
+  eprint        = {2609.39464},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2609.39464}
+}</pre>
+            </div>
+          </div>
+        </li>
+        <li id="pub-loopmoe2026" data-topics="training">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2609.35751" target="_blank" aria-label="PDF: How to Loop MoE">
+            <img src="papers/loopmoe2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">How to Loop MoE: Flatten the Experts, Untie the Attention</span><br>
+            <span class="pub-meta">Shouren Wang<sup>*</sup>, <strong>Chuang Ma</strong><sup>*</sup>, Mohsen Hariri, Debargha Ganguly, Wang Yang, Xiaoqing Tong, Qianying Liu, Xiaotian Han, and Vipin Chaudhary. <em>arXiv preprint</em>, 2026.</span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2609.35751" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2609.35751" target="_blank">[arXiv]</a> <a href="https://github.com/SR-A-W/how-to-loop-moe" target="_blank">[Code]</a> <a href="#" class="bib-toggle" aria-controls="bib-loopmoe2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-loopmoe2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@misc{wang2026loopmoe,
+  title         = {How to Loop MoE: Flatten the Experts, Untie the Attention},
+  author        = {Wang, Shouren and Ma, Chuang and Hariri, Mohsen and Ganguly, Debargha and Yang, Wang and Tong, Xiaoqing and Liu, Qianying and Han, Xiaotian and Chaudhary, Vipin},
+  year          = {2026},
+  eprint        = {2609.35751},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2609.35751}
+}</pre>
+            </div>
+          </div>
+        </li>
+        <li id="pub-agentskills2026" data-topics="benchmarks">
+          <a class="pub-thumb" href="papers/ssrn-6746498.pdf" target="_blank" aria-label="PDF: A Survey on Agent Skills for LLMs">
+            <img src="papers/agentskills2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><img src="logos/venues/ssrn.png" alt="SSRN"></span><span class="pub-title">A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems</span><br>
+            <span class="pub-meta">Wang Yang, Chaoda Song, Xinpeng Li, Shouren Wang, Nengbo Wang, Yanyan Zhang, <strong>Chuang Ma</strong>, Debargha Ganguly, Vikash Singh, Shuai Xu, Jing Ma, Yu Yin, Vipin Chaudhary, and Xiaotian Han. <em>SSRN preprint</em>, 2026.</span><br>
+            <span class="pub-links"><a href="papers/ssrn-6746498.pdf" target="_blank">[PDF]</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6746498" target="_blank">[SSRN]</a> <a href="#" class="bib-toggle" aria-controls="bib-agentskills2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-agentskills2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@misc{yang2026agentskills,
+  title        = {A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems},
+  author       = {Yang, Wang and Song, Chaoda and Li, Xinpeng and Wang, Shouren and Wang, Nengbo and Zhang, Yanyan and Ma, Chuang and Ganguly, Debargha and Singh, Vikash and Xu, Shuai and Ma, Jing and Yin, Yu and Chaudhary, Vipin and Han, Xiaotian},
+  year         = {2026},
+  howpublished = {SSRN preprint 6746498},
+  url          = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6746498}
+}</pre>
+            </div>
+          </div>
+        </li>
+        <li id="pub-agentce2026" data-topics="benchmarks">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2604.06111" target="_blank" aria-label="PDF: AgentCE-Bench">
+            <img src="papers/agentce2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">AgentCE-Bench: Agent Configurable Evaluation with Scalable Horizons and Controllable Difficulty under Lightweight Environments</span><br>
+            <span class="pub-meta">Wang Yang, Chaoda Song, Xinpeng Li, Debargha Ganguly, <strong>Chuang Ma</strong>, Shouren Wang, Zhihao Dou, Yuli Zhou, Vipin Chaudhary, and Xiaotian Han. <em>arXiv preprint</em>, 2026.</span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2604.06111" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2604.06111" target="_blank">[arXiv]</a> <a href="#" class="bib-toggle" aria-controls="bib-agentce2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-agentce2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@misc{yang2026agentce,
+  title         = {AgentCE-Bench: Agent Configurable Evaluation with Scalable Horizons and Controllable Difficulty under Lightweight Environments},
+  author        = {Yang, Wang and Song, Chaoda and Li, Xinpeng and Ganguly, Debargha and Ma, Chuang and Wang, Shouren and Dou, Zhihao and Zhou, Yuli and Chaudhary, Vipin and Han, Xiaotian},
+  year          = {2026},
+  eprint        = {2604.06111},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2604.06111}
+}</pre>
+            </div>
+          </div>
+        </li>
+        <li id="pub-crossdomain2026" data-topics="training">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2602.01365" target="_blank" aria-label="PDF: When Domains Interact">
+            <img src="papers/crossdomain2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning</span><br>
+            <span class="pub-meta">Wang Yang, Shouren Wang, Chaoda Song, <strong>Chuang Ma</strong>, Xinpeng Li, Nengbo Wang, Kaixiong Zhou, Vipin Chaudhary, and Xiaotian Han. <em>arXiv preprint</em>, 2026.</span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2602.01365" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2602.01365" target="_blank">[arXiv]</a> <a href="#" class="bib-toggle" aria-controls="bib-crossdomain2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-crossdomain2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@misc{yang2026domains,
+  title         = {When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning},
+  author        = {Yang, Wang and Wang, Shouren and Song, Chaoda and Ma, Chuang and Li, Xinpeng and Wang, Nengbo and Zhou, Kaixiong and Chaudhary, Vipin and Han, Xiaotian},
+  year          = {2026},
+  eprint        = {2602.01365},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2602.01365}
+}</pre>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <details class="pub-others">
+        <summary>Others</summary>
+        <ul class="pub-list">
+          <li id="pub-jmo2026" data-topics="benchmarks">
+            <div class="pub-thumb">
+              <img src="papers/jmo2026-thumb.png" alt="JMO benchmark" width="90" height="127" loading="lazy" decoding="async">
+            </div>
+            <div class="pub-text">
+              <span class="pub-venue pub-venue-alt"><b>Under review</b></span><span class="pub-title">JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</span><br>
+              <span class="pub-meta">Qianying Liu, <strong>Chuang Ma</strong>, Chaoran Liu, Fei Cheng, and Sadao Kurohashi.</span><br>
+              <span class="pub-links"><a href="#" class="bib-toggle" aria-controls="bib-jmo2026" aria-expanded="false">[BibTeX]</a></span>
+              <div class="bibtex" id="bib-jmo2026" hidden>
+                <button type="button" class="bib-copy">Copy</button>
+<pre>@unpublished{liu2026jmo,
+  title  = {JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems},
+  author = {Liu, Qianying and Ma, Chuang and Liu, Chaoran and Cheng, Fei and Kurohashi, Sadao},
+  year   = {2026},
+  note   = {Under review}
+}</pre>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </details>
+    </div>
   </section>
 
   <section id="talks">
-    <h2>Talks & Presentations</h2>
+    <h2>Talks &amp; Presentations</h2>
     <div class="entry">
-      <p><strong>JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</strong>, Qianying Liu, <strong>Chuang Ma</strong>, et al. MathNLP Workshop, EMNLP 2025.</p>
+      <div class="entry-head">
+        <h3>Poster and flash talk, 20th ICT Innovation <span class="todo">TODO: add title and slides</span></h3>
+        <span class="entry-date">Feb. 2026</span>
+      </div>
+      <p><a href="https://ict-nw.i.kyoto-u.ac.jp/ict-innovation/20th/" target="_blank">20th ICT Innovation</a>, Kyoto University, Kyoto, Japan.</p>
     </div>
     <div class="entry">
-      <p><strong>Neural Collapse in Cumulative Link Models for Ordinal Regression</strong>, The 80th Annual Meeting of the Physical Society of Japan, Hiroshima, Sep. 2025.</p>
+      <div class="entry-head">
+        <h3>Neural Collapse in Cumulative Link Models for Ordinal Regression <span class="entry-note">(invited talk)</span> <span class="todo">TODO: confirm title</span></h3>
+        <span class="entry-date">Dec. 2025</span>
+      </div>
+      <p>Yoshino Group, Graduate School of Science, Osaka University, Osaka, Japan.</p>
     </div>
     <div class="entry">
-      <p><strong>Exploring Collapse Phenomena in the Feature Space of Overparameterized Neural Networks for Imbalanced Regression through Unconstrained Feature Model</strong>, The 27th Information-Based Induction Sciences Workshop, Saitama, Nov. 2024.</p>
+      <div class="entry-head">
+        <h3>Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model <span class="entry-note">(poster)</span></h3>
+        <span class="entry-date">Dec. 2025</span>
+      </div>
+      <p>NeurIPS 2025, San Diego, USA. <span class="entry-links"><a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202025/115928.png" target="_blank">[Poster]</a> <a href="https://neurips.cc/media/neurips-2025/Slides/115928.pdf" target="_blank">[Slides]</a> <a href="https://neurips.cc/virtual/2025/loc/san-diego/poster/115928" target="_blank">[Video]</a></span></p>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Presentation at IBIS 2025 <span class="todo">TODO: add title and format</span></h3>
+        <span class="entry-date">Nov. 2025</span>
+      </div>
+      <p>The 28th Information-Based Induction Sciences Workshop (<a href="https://ibisml.org/ibis2025/" target="_blank">IBIS 2025</a>), Okinawa, Japan.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>JMO: A Benchmark for Mathematical Reasoning on Japanese Olympiad Problems</h3>
+        <span class="entry-date">Nov. 2025</span>
+      </div>
+      <p>Qianying Liu, <strong>Chuang Ma</strong>, et al. <a href="https://sites.google.com/view/mathnlp2025" target="_blank">MathNLP Workshop</a>, EMNLP 2025.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Neural Collapse in Cumulative Link Models for Ordinal Regression <span class="entry-note">(oral)</span></h3>
+        <span class="entry-date">Sep. 2025</span>
+      </div>
+      <p>The 80th Annual Meeting of the Physical Society of Japan, Hiroshima, Japan.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Exploring Collapse Phenomena in the Feature Space of Overparameterized Neural Networks for Imbalanced Regression through Unconstrained Feature Model <span class="entry-note">(poster)</span></h3>
+        <span class="entry-date">Nov. 2024</span>
+      </div>
+      <p>The 27th Information-Based Induction Sciences Workshop (<a href="https://ibisml.org/ibis2024/" target="_blank">IBIS 2024</a>), Saitama, Japan.</p>
     </div>
   </section>
 
@@ -561,24 +1087,21 @@
     </div>
   </section>
 
-  <!-- Skills — 待填内容后启用（同时取消上方导航项的注释）。
-       版式：.skill-row 左标签 + .tag-list 点号分隔条目，样式已就位。
   <section id="skills">
     <h2>Skills</h2>
     <div class="skill-row">
       <div class="skill-label">Programming &amp; Frameworks</div>
-      <div class="tag-list"><span></span></div>
+      <div class="tag-list"><span>Python</span><span>PyTorch</span><span>NumPy / SciPy</span><span>Hugging Face Transformers</span><span class="todo">TODO: confirm and extend (e.g., JAX, C++, LaTeX)</span></div>
     </div>
     <div class="skill-row">
       <div class="skill-label">Infrastructure &amp; Engineering</div>
-      <div class="tag-list"><span></span></div>
+      <div class="tag-list"><span>Linux GPU server administration (lab server administrator since 2024)</span><span>Git</span><span class="todo">TODO: confirm and extend (e.g., Slurm, Docker, distributed training)</span></div>
     </div>
     <div class="skill-row">
       <div class="skill-label">Languages</div>
-      <div class="tag-list"><span></span></div>
+      <div class="tag-list"><span>Chinese (native)</span><span>Japanese</span><span>English</span><span class="todo">TODO: add proficiency levels (e.g., JLPT, TOEFL)</span></div>
     </div>
   </section>
-  -->
 
   <section id="awards">
     <h2>Awards & Scholarships</h2>
@@ -652,10 +1175,179 @@
     </p>
   </section>
 
+</main>
 
-</div>
+<footer>&copy; 2026 Chuang Ma &middot; Last updated <span id="last-updated">October 2026</span></footer>
 
-<footer>&copy; 2026 Chuang Ma</footer>
+<script>
+(function () {
+  var $ = function (sel, root) { return (root || document).querySelector(sel); };
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  /* ── Bio language switch (EN / 日本語 / 中文); remembered per browser ── */
+  var LANGS = ['en', 'ja', 'zh'];
+  function setLang(lang) {
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    $$('.bio[data-lang]').forEach(function (b) { b.hidden = b.getAttribute('data-lang') !== lang; });
+    $$('.lang-switch button').forEach(function (btn) {
+      var on = btn.getAttribute('data-lang') === lang;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('bio-lang', lang); } catch (e) {}
+  }
+  $$('.lang-switch button').forEach(function (btn) {
+    btn.addEventListener('click', function () { setLang(btn.getAttribute('data-lang')); });
+  });
+  var savedLang = null;
+  try { savedLang = localStorage.getItem('bio-lang'); } catch (e) {}
+  if (savedLang && savedLang !== 'en') setLang(savedLang);
+
+  /* ── News: show the latest items, expand on demand ── */
+  var news = $('.news-list');
+  var newsBtn = $('.news-toggle');
+  var NEWS_VISIBLE = 8;
+  if (news && newsBtn) {
+    var total = $$('.news-item', news).length;
+    if (total > NEWS_VISIBLE) {
+      news.classList.add('collapsed');
+      var renderNews = function () {
+        var collapsed = news.classList.contains('collapsed');
+        newsBtn.textContent = collapsed ? 'Show all ' + total + ' updates ▾' : 'Show fewer ▴';
+        newsBtn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      };
+      newsBtn.addEventListener('click', function () {
+        news.classList.toggle('collapsed');
+        renderNews();
+      });
+      renderNews();
+    } else {
+      newsBtn.hidden = true;
+    }
+  }
+
+  /* ── Publications: topic filter (chips and research cards) ── */
+  var chips = $$('.pub-filters button');
+  function applyFilter(topic) {
+    chips.forEach(function (c) {
+      var on = c.getAttribute('data-topic') === topic;
+      c.classList.toggle('active', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $$('.pub-list > li').forEach(function (li) {
+      var topics = (li.getAttribute('data-topics') || '').split(/\s+/);
+      li.hidden = !(topic === 'all' || topics.indexOf(topic) >= 0);
+    });
+    $$('.pub-others').forEach(function (d) {
+      var items = $$('li', d);
+      var allHidden = items.every(function (li) { return li.hidden; });
+      d.hidden = allHidden;
+      if (!allHidden && topic !== 'all') d.open = true;
+    });
+    $$('.pub-group').forEach(function (g) {
+      g.hidden = $$('li', g).every(function (li) { return li.hidden; });
+    });
+  }
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () { applyFilter(c.getAttribute('data-topic')); });
+  });
+  $$('.research-card-link[data-topic]').forEach(function (a) {
+    a.addEventListener('click', function () { applyFilter(a.getAttribute('data-topic')); });
+  });
+
+  /* ── Links into a collapsed <details> should open it first ── */
+  function revealHashTarget(hash) {
+    if (!hash || hash.length < 2) return;
+    var target = document.getElementById(hash.slice(1));
+    var details = target && target.closest ? target.closest('details') : null;
+    if (details) details.open = true;
+  }
+  $$('a[href^="#pub-"]').forEach(function (a) {
+    a.addEventListener('click', function () { revealHashTarget(a.getAttribute('href')); });
+  });
+  window.addEventListener('hashchange', function () { revealHashTarget(location.hash); });
+  revealHashTarget(location.hash);
+
+  /* ── BibTeX: toggle and copy ── */
+  $$('.bib-toggle').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var box = document.getElementById(a.getAttribute('aria-controls'));
+      if (!box) return;
+      var open = box.hidden;
+      box.hidden = !open;
+      a.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  $$('.bib-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var pre = btn.parentNode.querySelector('pre');
+      var text = pre ? pre.textContent : '';
+      var done = function (ok) {
+        btn.textContent = ok ? 'Copied' : 'Select and copy';
+        setTimeout(function () { btn.textContent = 'Copy'; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      } else if (pre) {
+        var range = document.createRange();
+        range.selectNodeContents(pre);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        done(document.execCommand && document.execCommand('copy'));
+      }
+    });
+  });
+
+  /* ── Scrollspy: highlight the section currently in view ── */
+  var navLinks = $$('.topbar a[href^="#"]');
+  var sections = navLinks
+    .map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); })
+    .filter(Boolean);
+  var ticking = false;
+  function updateActive() {
+    ticking = false;
+    var probe = 64;
+    var current = null;
+    var bestTop = -Infinity;
+    sections.forEach(function (s) {
+      var top = s.getBoundingClientRect().top;
+      if (top <= probe && top > bestTop) { bestTop = top; current = s; }
+    });
+    var atBottom = window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 2;
+    if (atBottom && sections.length) current = sections[sections.length - 1];
+    navLinks.forEach(function (a) {
+      a.classList.toggle('active', !!current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(updateActive); }
+  }
+  if (sections.length) {
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    updateActive();
+  }
+
+  /* ── Footer: last updated, from the Last-Modified header (set by GitHub Pages on deploy) ── */
+  var lu = $('#last-updated');
+  if (lu) {
+    var d = new Date(document.lastModified);
+    if (!isNaN(d.getTime())) {
+      lu.textContent = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+    }
+  }
+
+  /* ── Print: expand everything so nothing is hidden on paper ── */
+  window.addEventListener('beforeprint', function () {
+    $$('details').forEach(function (dt) { dt.open = true; });
+    if (news) news.classList.remove('collapsed');
+    applyFilter('all');
+    $$('.bio[data-lang]').forEach(function (b) { b.hidden = b.getAttribute('data-lang') !== 'en'; });
+  });
+})();
+</script>
 
 </body>
 </html>

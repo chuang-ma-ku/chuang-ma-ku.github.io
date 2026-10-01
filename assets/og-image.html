@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>OG image source (1200x630)</title>
+  <!-- Regenerate og-image.png with headless Chrome:
+       chrome --headless=new --window-size=1200,630 --screenshot=og-image.png assets/og-image.html -->
+  <style>
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #111; }
+    .card { position: relative; width: 1200px; height: 630px; padding: 78px 84px 60px; box-sizing: border-box;
+      display: flex; flex-direction: column; justify-content: space-between; }
+    .bar { position: absolute; left: 0; top: 0; width: 100%; height: 12px; background: #111318; }
+    .top { display: flex; align-items: center; gap: 44px; }
+    .photo { width: 176px; height: 176px; border-radius: 50%; object-fit: cover; flex-shrink: 0; box-shadow: 0 0 0 6px #efefef; }
+    h1 { margin: 0; font-size: 76px; font-weight: 700; letter-spacing: -0.025em; line-height: 1; }
+    .sub { font-size: 30px; color: #555; margin-top: 16px; }
+    .tag { font-size: 29px; line-height: 1.4; color: #333; max-width: 1030px; }
+    .bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+    .url { font-size: 24px; color: #777; }
+    .chips { display: flex; gap: 10px; }
+    .chips span { border: 2px solid #e2e2e2; border-radius: 999px; padding: 6px 16px; font-size: 20px; color: #444; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="bar"></div>
+    <div class="top">
+      <img class="photo" src="../photo.PNG" alt="" />
+      <div>
+        <h1>Chuang Ma</h1>
+        <div class="sub">Ph.D. Candidate, Kyoto University &middot; Research Assistant, NII LLMC</div>
+      </div>
+    </div>
+    <div class="tag">I study how neural networks organize what they learn, from the geometry of representations in theory to the mechanisms behind reasoning in multimodal LLMs.</div>
+    <div class="bottom">
+      <div class="url">chuang-ma-ku.github.io</div>
+      <div class="chips"><span>Deep Learning Theory</span><span>Interpretability</span><span>Multimodal LLMs</span></div>
+    </div>
+  </div>
+</body>
+</html>
