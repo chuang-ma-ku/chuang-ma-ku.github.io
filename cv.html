@@ -23,19 +23,20 @@
       padding: 8px 24px; font-size: 12.5px; display: flex; gap: 18px; justify-content: center;
     }
     .page { max-width: 760px; margin: 0 auto; padding: 28px 24px 40px; }
-    header {
-      display: flex; justify-content: space-between; align-items: flex-start; gap: 18px;
-      padding-bottom: 8px; border-bottom: 2px solid var(--text); margin-bottom: 12px;
-    }
+    header { padding-bottom: 8px; border-bottom: 2px solid var(--text); margin-bottom: 12px; }
     h1 { font-size: 22pt; line-height: 1.1; letter-spacing: -0.01em; }
-    .role { color: var(--muted); margin-top: 4px; font-size: 9.8pt; line-height: 1.4; }
-    .contact { text-align: right; font-size: 9.3pt; color: var(--muted); line-height: 1.5; white-space: nowrap; }
+    .role { color: var(--text); margin-top: 5px; font-size: 9.8pt; line-height: 1.45; }
+    .contact { display: flex; flex-wrap: wrap; margin-top: 3px; font-size: 9.3pt; color: var(--muted); line-height: 1.5; }
+    .contact span + span::before { content: "\00B7"; margin: 0 7px; color: var(--faint); }
     h2 {
       font-size: 10.2pt; text-transform: uppercase; letter-spacing: 0.06em;
       border-bottom: 1px solid var(--rule); padding-bottom: 2px; margin: 11px 0 5px; break-after: avoid;
     }
     .entry { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 4px; break-inside: avoid; }
-    .entry .main { min-width: 0; }
+    .entry .main { flex: 1; min-width: 0; }
+    .entry .logo { width: 18px; height: 18px; flex-shrink: 0; object-fit: contain; margin-top: 1px; margin-right: -4px; }
+    .entry .logo-stack { display: flex; flex-direction: column; gap: 3px; flex-shrink: 0; margin-right: -4px; }
+    .entry .logo-stack .logo { margin: 0; }
     .entry .date { white-space: nowrap; color: var(--faint); font-size: 9.4pt; padding-top: 1px; }
     .entry b, .pubs b { font-weight: 600; }
     .sub { color: var(--muted); font-size: 9.6pt; }
@@ -55,9 +56,8 @@
       a { color: inherit; }
     }
     @media (max-width: 640px) {
-      header { flex-direction: column; }
-      .contact { text-align: left; white-space: normal; }
-      .entry { flex-direction: column; gap: 0; }
+      .entry { flex-wrap: wrap; gap: 4px 10px; }
+      .entry .date { width: 100%; padding-left: 28px; }
     }
   </style>
 </head>
@@ -70,39 +70,43 @@
 
 <div class="page">
   <header>
-    <div>
-      <h1>Chuang Ma</h1>
-      <div class="role">
-        Ph.D. Candidate, Graduate School of Informatics, Kyoto University<br>
-        Research Assistant, Research and Development Center for Large Language Models (LLMC), National Institute of Informatics
-      </div>
+    <h1>Chuang Ma</h1>
+    <div class="role">
+      Ph.D. Candidate, Graduate School of Informatics, Kyoto University<br>
+      Research Assistant, LLMC, National Institute of Informatics
     </div>
     <div class="contact">
-      Kyoto, Japan<br>
-      <a href="mailto:ma.chuang.52h@st.kyoto-u.ac.jp">ma.chuang.52h@st.kyoto-u.ac.jp</a><br>
-      <a href="mailto:chuang_ma@nii.ac.jp">chuang_ma@nii.ac.jp</a><br>
-      <a href="https://chuang-ma-ku.github.io/">chuang-ma-ku.github.io</a> &middot;
-      <a href="https://scholar.google.com/citations?user=0c2D_NAAAAAJ">Google Scholar</a> &middot;
-      <a href="https://github.com/chuang-ma-ku">GitHub</a><br>
-      ORCID <a href="https://orcid.org/0009-0003-2876-4715">0009-0003-2876-4715</a> &middot; <a href="https://openreview.net/profile?id=~Chuang_Ma2">OpenReview</a>
+      <span>Kyoto, Japan</span>
+      <span><a href="mailto:ma.chuang.52h@st.kyoto-u.ac.jp">ma.chuang.52h@st.kyoto-u.ac.jp</a></span>
+      <span><a href="mailto:chuang_ma@nii.ac.jp">chuang_ma@nii.ac.jp</a></span>
+    </div>
+    <div class="contact">
+      <span><a href="https://chuang-ma-ku.github.io/">chuang-ma-ku.github.io</a></span>
+      <span><a href="https://scholar.google.com/citations?user=0c2D_NAAAAAJ">Google Scholar</a></span>
+      <span><a href="https://github.com/chuang-ma-ku">GitHub</a></span>
+      <span>ORCID <a href="https://orcid.org/0009-0003-2876-4715">0009-0003-2876-4715</a></span>
+      <span><a href="https://openreview.net/profile?id=~Chuang_Ma2">OpenReview</a></span>
     </div>
   </header>
 
-  <h2>Research Interests</h2>
+  <h2>Research Areas</h2>
   <p>Deep learning theory; LLM / MLLM mechanistic interpretability; MLLM pretraining; LLM post-training.</p>
 
   <h2>Education</h2>
   <div class="entry">
+    <img class="logo" src="logos/kyoto-u.png" alt="">
     <div class="main"><b>Doctor of Informatics</b>, Kyoto University
       <div class="sub">Mathematical Information Systems Group, System Science Course, Graduate School of Informatics. Advisors: Prof. Toshiyuki Tanaka and Prof. Tomoyuki Obuchi.</div></div>
     <div class="date">Apr. 2024 – Present</div>
   </div>
   <div class="entry">
+    <img class="logo" src="logos/kyoto-u.png" alt="">
     <div class="main"><b>Master of Informatics</b>, Kyoto University
       <div class="sub">Same group and advisors as the doctoral program.</div></div>
     <div class="date">Apr. 2022 – Mar. 2024</div>
   </div>
   <div class="entry">
+    <img class="logo" src="logos/dlut.png" alt="">
     <div class="main"><b>Bachelor of Engineering in Software Engineering</b>, Dalian University of Technology
       <div class="sub">Dual degree: Bachelor of Science in Information Science, Ritsumeikan University (Oct. 2019 – Sep. 2021). Advisor: Prof. Tadahiro Taniguchi.</div></div>
     <div class="date">Sep. 2017 – Sep. 2021</div>
@@ -110,21 +114,25 @@
 
   <h2>Research Experience</h2>
   <div class="entry">
+    <span class="logo-stack"><img class="logo" src="logos/ucl.png" alt=""><img class="logo" src="logos/nvidia.png" alt=""></span>
     <div class="main"><b>Research Collaborator</b>, Science of Fundamental AI Research (SOFAIR) Lab and NVIDIA
       <div class="sub">SOFAIR is led by UCL with the University of Oxford, the University of Cambridge and the University of Edinburgh. Multilingual and multimodal pretraining toward a 9B-parameter model trained on fully license-compliant data, to be released fully open source.</div></div>
     <div class="date">Aug. 2026 – Present</div>
   </div>
   <div class="entry">
+    <img class="logo" src="logos/nii.png" alt="">
     <div class="main"><b>Research Assistant</b>, LLMC, National Institute of Informatics
       <div class="sub">Interpretability and explainability of multimodal large language models, with Dr. Qianying Liu and Prof. Akiko Aizawa.</div></div>
     <div class="date">May 2025 – Present</div>
   </div>
   <div class="entry">
+    <img class="logo" src="logos/kyoto-u.png" alt="">
     <div class="main"><b>Research Assistant</b>, Graduate School of Informatics, Kyoto University
       <div class="sub">Numerical experiments and research support in the KAKENHI project “Statistical Mechanical Approaches to High-Dimensional Machine Learning.”</div></div>
     <div class="date">Aug. 2022 – Present</div>
   </div>
   <div class="entry">
+    <img class="logo" src="logos/kyoto-u.png" alt="">
     <div class="main"><b>Laboratory server administrator</b>, Mathematical Information Systems Group, Kyoto University</div>
     <div class="date">Apr. 2024 – Present</div>
   </div>
