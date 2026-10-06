@@ -11,8 +11,8 @@
   <style>
     :root { --text: #111; --muted: #555; --faint: #777; --rule: #999; --line: #ddd; --link: #1a0dab; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    @page { size: A4; margin: 12mm 14mm 12mm; }
-    html { font-size: 9.6pt; }
+    @page { size: A4; margin: 11mm 13mm 11mm; }
+    html { font-size: 9.4pt; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: var(--text); line-height: 1.4; background: #fff; overflow-wrap: break-word;
@@ -30,7 +30,7 @@
     .contact span + span::before { content: "\00B7"; margin: 0 7px; color: var(--faint); }
     h2 {
       font-size: 10.2pt; text-transform: uppercase; letter-spacing: 0.06em;
-      border-bottom: 1px solid var(--rule); padding-bottom: 2px; margin: 11px 0 5px; break-after: avoid;
+      border-bottom: 1px solid var(--rule); padding-bottom: 2px; margin: 9px 0 4px; break-after: avoid;
     }
     .entry { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 4px; break-inside: avoid; }
     .entry .main { flex: 1; min-width: 0; }
@@ -46,6 +46,10 @@
     .t { font-weight: 600; }
     .v { font-style: italic; }
     .note { color: var(--faint); font-size: 8.8pt; margin-top: 2px; }
+    ul.skills { list-style: none; }
+    ul.skills li { margin-bottom: 2px; padding-left: 0; }
+    ul.skills b { font-weight: 600; }
+    .ph { color: #b3261e; border: 1px dashed #b3261e; border-radius: 3px; padding: 0 4px; }
     footer {
       margin-top: 16px; padding-top: 6px; border-top: 1px solid var(--rule);
       color: var(--faint); font-size: 8.5pt; display: flex; justify-content: space-between;
@@ -84,6 +88,14 @@
 
   <h2>Research Areas</h2>
   <p>Deep learning theory; LLM / MLLM mechanistic interpretability; MLLM pretraining; LLM post-training.</p>
+
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li><b>Large-scale LLM training and inference:</b> extensive hands-on experience with distributed training and inference on 100+ GPUs; familiar with frameworks such as <span class="ph">[framework], [framework]</span>.</li>
+    <li><b>Clusters and scheduling:</b> highly proficient with Slurm and PBS; 3+ years of coordinating and administering GPU clusters shared by several concurrent research projects.</li>
+    <li><b>Theory:</b> strong theoretical analysis skills.</li>
+    <li><b>Tools and working style:</b> highly proficient user of flagship commercial AI models; highly motivated and energetic, and enjoys collaborative work.</li>
+  </ul>
 
   <h2>Education</h2>
   <div class="entry">
