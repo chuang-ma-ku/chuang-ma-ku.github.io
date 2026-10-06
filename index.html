@@ -524,11 +524,12 @@
 
     /* ── News ── */
     .news-list {
+      max-height: 120px;
+      overflow-y: auto;
       font-size: 12.5px;
       border: 1px solid var(--border-lighter);
       padding: 8px 10px;
     }
-    .news-list.collapsed .news-item:nth-child(n + 9) { display: none; }
     .news-item {
       display: flex;
       gap: 10px;
@@ -541,17 +542,6 @@
       flex-shrink: 0;
       min-width: 70px;
     }
-    .news-toggle {
-      display: inline-block;
-      margin-top: 6px;
-      background: none;
-      border: 0;
-      padding: 0;
-      font-size: 12px;
-      color: var(--link);
-      cursor: pointer;
-    }
-    .news-toggle:hover { text-decoration: underline; }
 
     /* ── TODO markers: remove once the content is filled in ── */
     .todo {
@@ -593,6 +583,7 @@
       .section-head { flex-direction: column; align-items: flex-start; gap: 6px; }
       .todo { white-space: normal; }
       .scroll-box { max-height: 260px; }
+      .news-list { max-height: 200px; }
     }
 
     /* ── Print: a clean, CV-like paper version ── */
@@ -602,16 +593,15 @@
       body { font-size: 10.5pt; color: #000; background: #fff; }
       a { color: #000; }
       .topbar, .hero-links, .hero-cta, .lang-switch, .pub-filters, .bib-toggle, .bibtex,
-      .news-toggle, .todo, .pub-thumb, .pub-others summary, .section-lead { display: none !important; }
+      .todo, .pub-thumb, .pub-others summary, .section-lead { display: none !important; }
       .wrap { max-width: none; padding: 0; }
       .hero { padding: 0 0 10px; }
       .hero .photo { width: 56px; height: 56px; }
       section { margin-bottom: 16px; }
       section h2, .section-head, .pub-subhead { break-after: avoid; }
       .pub-list li, .entry, .entry-with-logo, .research-card, .news-item, .skill-row { break-inside: avoid; }
-      .news-list { border: 0; padding: 0; }
+      .news-list { max-height: none; overflow: visible; border: 0; padding: 0; }
       .scroll-box { max-height: none; overflow: visible; border: 0; padding: 0; }
-      .news-list.collapsed .news-item { display: flex !important; }
       .pub-venue { background: transparent; }
       .pub-venue b, .pub-venue-alt b { color: #000; }
       .pub-meta, .entry p, .info-box, .research-card p, .tag-list, .news-date, .entry-date { color: #333; }
@@ -759,7 +749,7 @@
 -->
   <section id="news">
     <h2>News</h2>
-    <div class="news-list">
+    <div class="news-list" tabindex="0" aria-label="News (scrollable list)">
       <div class="news-item"><span class="news-date">2026/09/30</span><span>New first-author preprint on head geometry and dynamics in federated regression, analyzed with an unconstrained feature model, posted on arXiv. <a href="https://arxiv.org/abs/2609.39464" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/09/28</span><span>New co-first-author preprint on how to loop mixture-of-experts models (How to Loop MoE) posted on arXiv. <a href="https://arxiv.org/abs/2609.35751" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/08/22</span><span>First-author paper on mechanistic diagnostics of spatial lexical bias in multimodal large language models accepted to the <a href="https://2026.emnlp.org/" target="_blank"><strong>EMNLP 2026</strong></a> Main Conference, to be held in Budapest in October. <a href="https://arxiv.org/abs/2606.01914" target="_blank">[link]</a></span></div>
@@ -794,7 +784,6 @@
       <div class="news-item"><span class="news-date">2022/04/01</span><span>Started M.S. in <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">Mathematical Information Systems Group</a> at <a href="https://www.i.kyoto-u.ac.jp/en/" target="_blank">Graduate School of Informatics</a>, Kyoto University, advised by Prof. <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">Toshiyuki Tanaka</a> and Prof. <a href="https://researchmap.jp/tobuchi?lang=en" target="_blank">Tomoyuki Obuchi</a>.</span></div>
       <div class="news-item"><span class="news-date">2021/09/27</span><span>Received B.S. in Information Science from Ritsumeikan University and B.E. in Software Engineering from Dalian University of Technology.</span></div>
     </div>
-    <button type="button" class="news-toggle" aria-expanded="false">Show all updates</button>
   </section>
 
   <section id="publications">
@@ -1276,29 +1265,6 @@
     if (savedLang && savedLang !== 'en') setLang(savedLang);
   }
 
-  /* ── News: show the latest items, expand on demand ── */
-  var news = $('.news-list');
-  var newsBtn = $('.news-toggle');
-  var NEWS_VISIBLE = 8;
-  if (news && newsBtn) {
-    var total = $$('.news-item', news).length;
-    if (total > NEWS_VISIBLE) {
-      news.classList.add('collapsed');
-      var renderNews = function () {
-        var collapsed = news.classList.contains('collapsed');
-        newsBtn.textContent = collapsed ? 'Show all ' + total + ' updates ▾' : 'Show fewer ▴';
-        newsBtn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
-      };
-      newsBtn.addEventListener('click', function () {
-        news.classList.toggle('collapsed');
-        renderNews();
-      });
-      renderNews();
-    } else {
-      newsBtn.hidden = true;
-    }
-  }
-
   /* ── Publications: topic filter (chips and research cards) ── */
   var chips = $$('.pub-filters button');
   function applyFilter(topic) {
@@ -1415,7 +1381,6 @@
   /* ── Print: expand everything so nothing is hidden on paper ── */
   window.addEventListener('beforeprint', function () {
     $$('details').forEach(function (dt) { dt.open = true; });
-    if (news) news.classList.remove('collapsed');
     applyFilter('all');
     $$('.bio[data-lang]').forEach(function (b) { b.hidden = b.getAttribute('data-lang') !== 'en'; });
   });
