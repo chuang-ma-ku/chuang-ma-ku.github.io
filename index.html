@@ -610,7 +610,7 @@
 <nav class="topbar" aria-label="Sections">
   <div class="wrap">
     <a href="#about">About</a>
-    <a href="#research">Research</a>
+    <!-- <a href="#research">Research</a> -->
     <a href="#news">News</a>
     <a href="#publications">Publications</a>
     <a href="#talks">Talks</a>
@@ -652,12 +652,14 @@
   <section id="about">
     <div class="section-head">
       <h2>About</h2>
+<!-- About 三语切换 — 暂不启用，只显示英文（启用时连同下方日文/中文简介一起取消注释）。
       <div class="lang-switch" role="group" aria-label="Bio language">
         <button type="button" data-lang="en" class="active" aria-pressed="true" lang="en">EN</button>
         <button type="button" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
         <button type="button" data-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
       </div>
-    </div>
+
+-->    </div>
     <div class="about-grid">
       <div class="bio-wrap">
         <div class="bio" data-lang="en" lang="en">
@@ -669,6 +671,7 @@
             I received my Master of Informatics from the same group and advisors at Kyoto University. Before that, I earned my Bachelor of Engineering in Software Engineering from Dalian University of Technology (Dual Degree: Bachelor of Science in Information Science, Ritsumeikan University), advised by Prof. Tadahiro Taniguchi.
           </p>
         </div>
+<!-- 日文简介 — 暂不启用。
         <div class="bio" data-lang="ja" lang="ja" hidden>
           <p>
             <a href="https://www.kyoto-u.ac.jp/ja" target="_blank">京都大学</a>大学院<a href="https://www.i.kyoto-u.ac.jp/" target="_blank">情報学研究科</a><a href="https://www.sys.i.kyoto-u.ac.jp/" target="_blank">システム科学コース</a> <a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">情報数理システム分野</a>の博士後期課程に在籍し、<a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">田中利幸</a>教授と<a href="https://researchmap.jp/tobuchi" target="_blank">小渕智之</a>准教授の指導を受けています。また、<a href="https://www.nii.ac.jp/" target="_blank">国立情報学研究所（NII）</a><a href="https://llmc.nii.ac.jp/" target="_blank">大規模言語モデル研究開発センター（LLMC）</a>のリサーチアシスタントとして、Qianying Liu 博士と相澤彰子教授のもとで研究に取り組んでいます。
@@ -677,6 +680,8 @@
             修士（情報学）は、京都大学の同じ研究室・同じ指導教員のもとで取得しました。それ以前は、大連理工大学でソフトウェア工学を専攻して学士（工学）を取得するとともに、立命館大学とのダブルディグリー・プログラムにより情報科学の学士（理学）を取得し、谷口忠大教授の指導を受けました。
           </p>
         </div>
+
+--><!-- 中文简介 — 暂不启用。
         <div class="bio" data-lang="zh" lang="zh-Hans" hidden>
           <p>
             我目前是<a href="https://www.kyoto-u.ac.jp/en" target="_blank">京都大学</a><a href="https://www.i.kyoto-u.ac.jp/en/" target="_blank">信息学研究科</a><a href="https://www.sys.i.kyoto-u.ac.jp/en/index.html" target="_blank">系统科学专业</a><a href="https://www-adsys.sys.i.kyoto-u.ac.jp/" target="_blank">信息数理系统研究室</a>的博士生，导师为<a href="https://www-adsys.sys.i.kyoto-u.ac.jp/tt/Tanaka-e.html" target="_blank">田中利幸</a>教授与<a href="https://researchmap.jp/tobuchi?lang=en" target="_blank">小渕智之</a>副教授。同时，我在<a href="https://www.nii.ac.jp/en/" target="_blank">国立信息学研究所（NII）</a><a href="https://llmc.nii.ac.jp/en/" target="_blank">大语言模型研发中心（LLMC）</a>担任研究助理，在 Qianying Liu 博士与相泽彰子教授的指导下开展研究。
@@ -685,7 +690,8 @@
             我在京都大学同一研究室、同一导师的指导下获得信息学硕士学位。此前，我在大连理工大学获得软件工程专业工学学士学位，并通过与立命馆大学的双学位项目获得信息科学理学学士学位，本科期间师从谷口忠大教授。
           </p>
         </div>
-      </div>
+
+-->      </div>
       <dl class="info-box">
         <dt>Interests</dt>
         <dd>Deep Learning Theory, Optimization, Mechanistic Interpretability, Multimodal LLMs, LLM Post-Training</dd>
@@ -693,6 +699,7 @@
     </div>
   </section>
 
+<!-- Research 主线概览 — 暂不启用（启用时同时取消上方导航项 Research 的注释）。
   <section id="research">
     <h2>Research</h2>
     <p class="section-lead">My work connects the theory of learned representations with how modern LLMs behave inside. It runs along four threads; click a thread to filter the publication list.</p>
@@ -733,6 +740,7 @@
     </div>
   </section>
 
+-->
   <section id="news">
     <h2>News</h2>
     <div class="news-list">
@@ -776,6 +784,7 @@
   <section id="publications">
     <h2>Publications</h2>
     <p class="pub-note">* Equal contribution.</p>
+<!-- Publications 主题筛选 — 暂不启用（各条目的 data-topics 属性保留，取消注释即可恢复）。
     <div class="pub-filters" role="group" aria-label="Filter publications by topic">
       <button type="button" data-topic="all" class="active" aria-pressed="true">All</button>
       <button type="button" data-topic="theory" aria-pressed="false">Theory</button>
@@ -784,6 +793,7 @@
       <button type="button" data-topic="benchmarks" aria-pressed="false">Benchmarks &amp; agents</button>
     </div>
 
+-->
     <div class="pub-group">
       <h3 class="pub-subhead">Published</h3>
       <ul class="pub-list">
@@ -1230,9 +1240,11 @@
   $$('.lang-switch button').forEach(function (btn) {
     btn.addEventListener('click', function () { setLang(btn.getAttribute('data-lang')); });
   });
-  var savedLang = null;
-  try { savedLang = localStorage.getItem('bio-lang'); } catch (e) {}
-  if (savedLang && savedLang !== 'en') setLang(savedLang);
+  if ($$('.lang-switch button').length) {
+    var savedLang = null;
+    try { savedLang = localStorage.getItem('bio-lang'); } catch (e) {}
+    if (savedLang && savedLang !== 'en') setLang(savedLang);
+  }
 
   /* ── News: show the latest items, expand on demand ── */
   var news = $('.news-list');
