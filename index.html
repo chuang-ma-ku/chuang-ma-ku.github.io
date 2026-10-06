@@ -457,6 +457,8 @@
       align-items: baseline;
       margin-bottom: 0;
     }
+    .entry-with-logo > div { flex: 1; min-width: 0; }
+    .entry-logo-stack { display: flex; flex-direction: column; gap: 5px; flex-shrink: 0; }
     .entry-logo {
       width: 16px;
       height: 16px;
@@ -1061,7 +1063,7 @@
   <section id="experience">
     <h2>Experience</h2>
     <div class="entry-with-logo">
-      <img class="entry-logo" src="logos/ucl.png" alt="UCL">
+      <span class="entry-logo-stack"><img class="entry-logo" src="logos/ucl.png" alt="UCL"><img class="entry-logo" src="logos/nvidia.png" alt="NVIDIA"></span>
       <div>
         <div class="entry-head">
           <h3>Research Collaborator, <a href="https://www.ucl.ac.uk/engineering/computer-science/research/research-groups-and-centres/sofair-lab" target="_blank">SOFAIR Lab</a> (led by UCL) and NVIDIA Europe</h3>
