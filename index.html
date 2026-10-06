@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chuang Ma — Academic Homepage</title>
-  <meta name="description" content="Chuang Ma is a Ph.D. candidate at Kyoto University and a research assistant at NII LLMC, working on deep learning theory, mechanistic interpretability, and large language models. Publications, talks, and contact." />
+  <meta name="description" content="Chuang Ma is a Ph.D. candidate at Kyoto University and a research assistant at NII LLMC, working on deep learning theory, mechanistic interpretability of LLMs and multimodal LLMs, and multimodal pretraining. Publications, talks, and contact." />
   <link rel="canonical" href="https://chuang-ma-ku.github.io/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -14,7 +14,7 @@
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Chuang Ma — Academic Homepage" />
-  <meta property="og:description" content="Ph.D. Candidate at Kyoto University. Research on deep learning theory, optimization, mechanistic interpretability, multimodal LLMs, and LLM post-training." />
+  <meta property="og:description" content="Ph.D. Candidate at Kyoto University. Research on deep learning theory, mechanistic interpretability of LLMs and multimodal LLMs, and multimodal pretraining." />
   <meta property="og:url" content="https://chuang-ma-ku.github.io/" />
   <meta property="og:image" content="https://chuang-ma-ku.github.io/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@chuangma_kyotou" />
   <meta name="twitter:title" content="Chuang Ma — Academic Homepage" />
-  <meta name="twitter:description" content="Ph.D. Candidate at Kyoto University. Research on deep learning theory, optimization, mechanistic interpretability, multimodal LLMs, and LLM post-training." />
+  <meta name="twitter:description" content="Ph.D. Candidate at Kyoto University. Research on deep learning theory, mechanistic interpretability of LLMs and multimodal LLMs, and multimodal pretraining." />
   <meta name="twitter:image" content="https://chuang-ma-ku.github.io/og-image.png" />
 
   <!-- Structured data for search engines -->
@@ -47,10 +47,9 @@
     ],
     "knowsAbout": [
       "Deep learning theory",
-      "Optimization",
-      "Mechanistic interpretability",
+      "Mechanistic interpretability of large language models",
       "Multimodal large language models",
-      "LLM post-training"
+      "Multimodal pretraining"
     ],
     "sameAs": [
       "https://scholar.google.com/citations?user=0c2D_NAAAAAJ",
@@ -513,6 +512,15 @@
     .tag-list span::after { content: " · "; }
     .tag-list span:last-child::after { content: ""; }
 
+    /* ── Scrollable list (Talks) ── */
+    .scroll-box {
+      max-height: 190px;
+      overflow-y: auto;
+      border: 1px solid var(--border-lighter);
+      padding: 8px 10px;
+    }
+    .scroll-box .entry:last-child { margin-bottom: 0; }
+
     /* ── News ── */
     .news-list {
       font-size: 12.5px;
@@ -583,6 +591,7 @@
       .entry-date { white-space: normal; }
       .section-head { flex-direction: column; align-items: flex-start; gap: 6px; }
       .todo { white-space: normal; }
+      .scroll-box { max-height: 260px; }
     }
 
     /* ── Print: a clean, CV-like paper version ── */
@@ -600,6 +609,7 @@
       section h2, .section-head, .pub-subhead { break-after: avoid; }
       .pub-list li, .entry, .entry-with-logo, .research-card, .news-item, .skill-row { break-inside: avoid; }
       .news-list { border: 0; padding: 0; }
+      .scroll-box { max-height: none; overflow: visible; border: 0; padding: 0; }
       .news-list.collapsed .news-item { display: flex !important; }
       .pub-venue { background: transparent; }
       .pub-venue b, .pub-venue-alt b { color: #000; }
@@ -699,8 +709,10 @@
 
 -->      </div>
       <dl class="info-box">
-        <dt>Interests</dt>
-        <dd>Deep Learning Theory, Optimization, Mechanistic Interpretability, Multimodal LLMs, LLM Post-Training</dd>
+        <dt>Research Areas</dt>
+        <dd>Deep Learning Theory; LLM / MLLM Mechanistic Interpretability; Multimodal Pretraining</dd>
+        <dt>Keywords</dt>
+        <dd>Neural Collapse, Unconstrained Feature Model, Federated Learning, Spatial Reasoning in MLLMs, Hybrid Thinking, Mixture-of-Experts, Reinforcement Learning for Reasoning, Agent Benchmarks</dd>
       </dl>
     </div>
   </section>
@@ -1009,6 +1021,7 @@
 
   <section id="talks">
     <h2>Talks &amp; Presentations</h2>
+    <div class="scroll-box" tabindex="0" aria-label="Talks and presentations (scrollable list)">
     <div class="entry">
       <div class="entry-head">
         <h3>2nd Japanese Symposium on Open Large Language Models <span class="upcoming">Upcoming</span></h3>
@@ -1057,6 +1070,7 @@
         <span class="entry-date">Nov. 2024</span>
       </div>
       <p>The 27th Information-Based Induction Sciences Workshop (<a href="https://ibisml.org/ibis2024/" target="_blank">IBIS 2024</a>), Saitama, Japan.</p>
+    </div>
     </div>
   </section>
 
