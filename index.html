@@ -747,6 +747,8 @@
   <section id="news">
     <h2>News</h2>
     <div class="news-list" tabindex="0" aria-label="News (scrollable list)">
+      <div class="news-item"><span class="news-date">2026/10/29</span><span>New co-authored preprint on multi-teacher adaptive on-policy self-distillation for LLM post-training (MTA-OPSD) posted on arXiv. <a href="https://arxiv.org/abs/2610.40574" target="_blank">[link]</a></span></div>
+      <div class="news-item"><span class="news-date">2026/10/18</span><span>New co-authored preprint probing the limits of one-pass decision models (What Can't Jev Decide?) posted on arXiv. <a href="https://arxiv.org/abs/2610.24929" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/09/30</span><span>New first-author preprint on head geometry and dynamics in federated regression, analyzed with an unconstrained feature model, posted on arXiv. <a href="https://arxiv.org/abs/2609.39464" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/09/28</span><span>New co-first-author preprint on how to loop mixture-of-experts models (How to Loop MoE) posted on arXiv. <a href="https://arxiv.org/abs/2609.35751" target="_blank">[link]</a></span></div>
       <div class="news-item"><span class="news-date">2026/08/22</span><span>First-author paper on mechanistic diagnostics of spatial lexical bias in multimodal large language models accepted to the <a href="https://2026.emnlp.org/" target="_blank"><strong>EMNLP 2026</strong></a> Main Conference, to be held in Budapest in October. <a href="https://arxiv.org/abs/2606.01914" target="_blank">[link]</a></span></div>
@@ -785,7 +787,7 @@
 
   <section id="publications">
     <h2>Publications</h2>
-    <p class="pub-note">* Equal contribution.</p>
+    <p class="pub-note">* Equal contribution. &dagger; Corresponding author.</p>
 <!-- Publications 主题筛选 — 暂不启用（各条目的 data-topics 属性保留，取消注释即可恢复）。
     <div class="pub-filters" role="group" aria-label="Filter publications by topic">
       <button type="button" data-topic="all" class="active" aria-pressed="true">All</button>
@@ -867,6 +869,50 @@
     <div class="pub-group">
       <h3 class="pub-subhead">Under Review</h3>
       <ul class="pub-list">
+        <li id="pub-selfdistill2026" data-topics="training">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2610.40574" target="_blank" aria-label="PDF: Every Token Needs Its Own Teacher">
+            <img src="papers/selfdistill2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">Every Token Needs Its Own Teacher: Multi-teacher Adaptive On-policy Self-distillation</span><br>
+            <span class="pub-meta">Yifu Luo, <strong>Chuang Ma</strong><sup>&dagger;</sup>, Zeyu Chen, Enkelejda Kasneci, Qi Chen, and Gjergji Kasneci. <em>arXiv preprint</em>, 2026.</span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2610.40574" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2610.40574" target="_blank">[arXiv]</a> <a href="https://github.com/xingzhejun/MTA-OPSD" target="_blank">[Code]</a> <a href="#" class="bib-toggle" aria-controls="bib-selfdistill2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-selfdistill2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@misc{luo2026everytoken,
+  title         = {Every Token Needs Its Own Teacher: Multi-teacher Adaptive On-policy Self-distillation},
+  author        = {Luo, Yifu and Ma, Chuang and Chen, Zeyu and Kasneci, Enkelejda and Chen, Qi and Kasneci, Gjergji},
+  year          = {2026},
+  eprint        = {2610.40574},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2610.40574}
+}</pre>
+            </div>
+          </div>
+        </li>
+        <li id="pub-jev2026" data-topics="benchmarks">
+          <a class="pub-thumb" href="https://arxiv.org/pdf/2610.24929" target="_blank" aria-label="PDF: What Can't Jev Decide?">
+            <img src="papers/jev2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">
+          </a>
+          <div class="pub-text">
+            <span class="pub-venue pub-venue-alt"><img src="logos/venues/arxiv.png" alt="arXiv"></span><span class="pub-title">What Can't Jev Decide? Probing the Limits of One-Pass Decision Models</span><br>
+            <span class="pub-meta">Wang Yang, Xinpeng Li, Yanyan Zhang, <strong>Chuang Ma</strong>, Shouren Wang, Jianzhe Wei, Liqin Ye, Xiaoran Cai, Mohsen Hariri, Vipin Chaudhary, and Xiaotian Han. <em>arXiv preprint</em>, 2026.</span><br>
+            <span class="pub-links"><a href="https://arxiv.org/pdf/2610.24929" target="_blank">[PDF]</a> <a href="https://arxiv.org/abs/2610.24929" target="_blank">[arXiv]</a> <a href="#" class="bib-toggle" aria-controls="bib-jev2026" aria-expanded="false">[BibTeX]</a></span>
+            <div class="bibtex" id="bib-jev2026" hidden>
+              <button type="button" class="bib-copy">Copy</button>
+<pre>@misc{yang2026jev,
+  title         = {What Can't Jev Decide? Probing the Limits of One-Pass Decision Models},
+  author        = {Yang, Wang and Li, Xinpeng and Zhang, Yanyan and Ma, Chuang and Wang, Shouren and Wei, Jianzhe and Ye, Liqin and Cai, Xiaoran and Hariri, Mohsen and Chaudhary, Vipin and Han, Xiaotian},
+  year          = {2026},
+  eprint        = {2610.24929},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2610.24929}
+}</pre>
+            </div>
+          </div>
+        </li>
         <li id="pub-fedreg2026" data-topics="theory">
           <a class="pub-thumb" href="https://arxiv.org/pdf/2609.39464" target="_blank" aria-label="PDF: Understanding Head Geometry and Dynamics in Federated Regression">
             <img src="papers/fedreg2026-thumb.png" alt="" width="90" height="127" loading="lazy" decoding="async">

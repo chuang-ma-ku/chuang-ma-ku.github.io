@@ -11,8 +11,8 @@
   <style>
     :root { --text: #111; --muted: #555; --faint: #777; --rule: #999; --line: #ddd; --link: #1a0dab; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    @page { size: A4; margin: 11mm 13mm 11mm; }
-    html { font-size: 9.4pt; }
+    @page { size: A4; margin: 10mm 12mm 10mm; }
+    html { font-size: 9.2pt; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: var(--text); line-height: 1.4; background: #fff; overflow-wrap: break-word;
@@ -30,7 +30,7 @@
     .contact span + span::before { content: "\00B7"; margin: 0 7px; color: var(--faint); }
     h2 {
       font-size: 10.2pt; text-transform: uppercase; letter-spacing: 0.06em;
-      border-bottom: 1px solid var(--rule); padding-bottom: 2px; margin: 9px 0 4px; break-after: avoid;
+      border-bottom: 1px solid var(--rule); padding-bottom: 2px; margin: 8px 0 3px; break-after: avoid;
     }
     .entry { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 4px; break-inside: avoid; }
     .entry .main { flex: 1; min-width: 0; }
@@ -42,7 +42,7 @@
     .sub { color: var(--muted); font-size: 9.6pt; }
     .pubhead { font-size: 9.2pt; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin: 6px 0 3px; }
     ol.pubs { padding-left: 1.5em; }
-    ol.pubs li { margin-bottom: 3px; break-inside: avoid; }
+    ol.pubs li { margin-bottom: 2px; break-inside: avoid; }
     .t { font-weight: 600; }
     .v { font-style: italic; }
     .note { color: var(--faint); font-size: 8.8pt; margin-top: 2px; }
@@ -142,7 +142,7 @@
   </div>
 
   <h2>Publications</h2>
-  <p class="note">* Equal contribution.</p>
+  <p class="note">* Equal contribution. &dagger; Corresponding author.</p>
   <div class="pubhead">Conference papers</div>
   <ol class="pubs">
     <li><span class="t">Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model.</span> <b>Chuang Ma</b>, Tomoyuki Obuchi, Toshiyuki Tanaka. <span class="v">Advances in Neural Information Processing Systems (NeurIPS)</span>, 2025. Poster. arXiv:2506.05801.</li>
@@ -151,6 +151,8 @@
   </ol>
   <div class="pubhead">Preprints and papers under review</div>
   <ol class="pubs" start="4">
+    <li><span class="t">Every Token Needs Its Own Teacher: Multi-teacher Adaptive On-policy Self-distillation.</span> Yifu Luo, <b>Chuang Ma</b>&dagger;, Zeyu Chen, Enkelejda Kasneci, Qi Chen, Gjergji Kasneci. arXiv:2610.40574, 2026.</li>
+    <li><span class="t">What Can't Jev Decide? Probing the Limits of One-Pass Decision Models.</span> Wang Yang, Xinpeng Li, Yanyan Zhang, <b>Chuang Ma</b>, Shouren Wang, Jianzhe Wei, Liqin Ye, Xiaoran Cai, Mohsen Hariri, Vipin Chaudhary, Xiaotian Han. arXiv:2610.24929, 2026.</li>
     <li><span class="t">Understanding Head Geometry and Dynamics in Federated Regression through a Natural Solution Selection Rule: An Unconstrained Feature Model Analysis.</span> <b>Chuang Ma</b>, Tomoyuki Obuchi. arXiv:2609.39464, 2026.</li>
     <li><span class="t">How to Loop MoE: Flatten the Experts, Untie the Attention.</span> Shouren Wang*, <b>Chuang Ma</b>*, Mohsen Hariri, Debargha Ganguly, Wang Yang, Xiaoqing Tong, Qianying Liu, Xiaotian Han, Vipin Chaudhary. arXiv:2609.35751, 2026.</li>
     <li><span class="t">A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems.</span> Wang Yang, Chaoda Song, Xinpeng Li, Shouren Wang, Nengbo Wang, Yanyan Zhang, <b>Chuang Ma</b>, Debargha Ganguly, Vikash Singh, Shuai Xu, Jing Ma, Yu Yin, Vipin Chaudhary, Xiaotian Han. SSRN preprint 6746498, 2026.</li>
