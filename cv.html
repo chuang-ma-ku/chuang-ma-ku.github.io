@@ -12,7 +12,7 @@
     :root { --text: #111; --muted: #555; --faint: #777; --rule: #999; --line: #ddd; --link: #1a0dab; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     @page { size: A4; margin: 10mm 12mm 10mm; }
-    html { font-size: 9.2pt; }
+    html { font-size: 9pt; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: var(--text); line-height: 1.4; background: #fff; overflow-wrap: break-word;
@@ -32,7 +32,7 @@
       font-size: 10.2pt; text-transform: uppercase; letter-spacing: 0.06em;
       border-bottom: 1px solid var(--rule); padding-bottom: 2px; margin: 8px 0 3px; break-after: avoid;
     }
-    .entry { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 4px; break-inside: avoid; }
+    .entry { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 3px; break-inside: avoid; }
     .entry .main { flex: 1; min-width: 0; }
     .entry .logo { width: 18px; height: 18px; flex-shrink: 0; object-fit: contain; margin-top: 1px; margin-right: -4px; }
     .entry .logo-stack { display: flex; flex-direction: column; gap: 3px; flex-shrink: 0; margin-right: -4px; }
@@ -40,9 +40,9 @@
     .entry .date { white-space: nowrap; color: var(--faint); font-size: 9.4pt; padding-top: 1px; }
     .entry b, .pubs b { font-weight: 600; }
     .sub { color: var(--muted); font-size: 9.6pt; }
-    .pubhead { font-size: 9.2pt; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin: 6px 0 3px; }
+    .pubhead { font-size: 9.2pt; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin: 6px 0 3px; break-after: avoid; }
     ol.pubs { padding-left: 1.5em; }
-    ol.pubs li { margin-bottom: 2px; break-inside: avoid; }
+    ol.pubs li { margin-bottom: 1px; break-inside: avoid; }
     .t { font-weight: 600; }
     .v { font-style: italic; }
     .note { color: var(--faint); font-size: 8.8pt; margin-top: 2px; }
@@ -50,7 +50,7 @@
     ul.skills li { margin-bottom: 2px; }
     ul.skills b { font-weight: 600; }
     footer {
-      margin-top: 16px; padding-top: 6px; border-top: 1px solid var(--rule);
+      margin-top: 8px; padding-top: 5px; border-top: 1px solid var(--rule);
       color: var(--faint); font-size: 8.5pt; display: flex; justify-content: space-between;
     }
     @media print {
@@ -151,6 +151,7 @@
   </ol>
   <div class="pubhead">Preprints and papers under review</div>
   <ol class="pubs" start="4">
+    <li><span class="t">Translated Summary Conditioning for Multilingual Large Language Model Pretraining.</span> Jiayi Wang, Adam Vawda, Xuyang Cao, Qianying Liu, <b>Chuang Ma</b>, Chaoran Liu, Fei Cheng, Shuyuan Zheng, Hirokazu Kiyomaru, Yao Lu, Sadao Kurohashi, Pontus Stenetorp. arXiv:2611.35466, 2026.</li>
     <li><span class="t">Every Token Needs Its Own Teacher: Multi-teacher Adaptive On-policy Self-distillation.</span> Yifu Luo, <b>Chuang Ma</b>&dagger;, Zeyu Chen, Enkelejda Kasneci, Qi Chen, Gjergji Kasneci. arXiv:2610.40574, 2026.</li>
     <li><span class="t">What Can't Jev Decide? Probing the Limits of One-Pass Decision Models.</span> Wang Yang, Xinpeng Li, Yanyan Zhang, <b>Chuang Ma</b>, Shouren Wang, Jianzhe Wei, Liqin Ye, Xiaoran Cai, Mohsen Hariri, Vipin Chaudhary, Xiaotian Han. arXiv:2610.24929, 2026.</li>
     <li><span class="t">Understanding Head Geometry and Dynamics in Federated Regression through a Natural Solution Selection Rule: An Unconstrained Feature Model Analysis.</span> <b>Chuang Ma</b>, Tomoyuki Obuchi. arXiv:2609.39464, 2026.</li>
@@ -185,7 +186,7 @@
   <h2>Languages</h2>
   <p>Chinese (native), English, Japanese.</p>
 
-  <footer><span>Chuang Ma &middot; Curriculum Vitae</span><span>Last updated October 2026</span></footer>
+  <footer><span>Chuang Ma &middot; Curriculum Vitae</span><span>Last updated December 2026</span></footer>
 </div>
 </body>
 </html>
